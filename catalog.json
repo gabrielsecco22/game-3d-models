@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "library": "game-3d-models",
+  "license": "MIT",
+  "authoring": {
+    "application": "Blender",
+    "version": "4.5 LTS"
+  },
+  "units": "meters",
+  "axes": {
+    "blender_up": "+Z",
+    "gltf_up": "+Y"
+  },
+  "assets": [
+    {
+      "id": "deck-tile",
+      "kind": "mesh",
+      "label": "Deck Tile",
+      "description": "A 2 \u00d7 2 m floor module with four raised plates.",
+      "tags": [
+        "industrial",
+        "modular",
+        "floor"
+      ],
+      "blender": {
+        "path": "library/industrial-kit.blend",
+        "object": "Deck Tile"
+      },
+      "glb": "exports/deck-tile.glb",
+      "dimensions_m_xyz_blender": [
+        2.0,
+        2.0,
+        0.184
+      ],
+      "triangles": 540,
+      "pivot": "base-center"
+    },
+    {
+      "id": "wall-panel",
+      "kind": "mesh",
+      "label": "Wall Panel",
+      "description": "A 2 m wide and 2.5 m tall wall module finished on both sides.",
+      "tags": [
+        "industrial",
+        "modular",
+        "wall"
+      ],
+      "blender": {
+        "path": "library/industrial-kit.blend",
+        "object": "Wall Panel"
+      },
+      "glb": "exports/wall-panel.glb",
+      "dimensions_m_xyz_blender": [
+        2.0,
+        0.276,
+        2.5
+      ],
+      "triangles": 756,
+      "pivot": "base-center"
+    },
+    {
+      "id": "door-frame",
+      "kind": "mesh",
+      "label": "Door Frame",
+      "description": "A walk-through module with a nominal 1.28 \u00d7 2.12 m opening.",
+      "tags": [
+        "industrial",
+        "modular",
+        "doorway"
+      ],
+      "blender": {
+        "path": "library/industrial-kit.blend",
+        "object": "Door Frame"
+      },
+      "glb": "exports/door-frame.glb",
+      "dimensions_m_xyz_blender": [
+        2.0,
+        0.324,
+        2.5
+      ],
+      "triangles": 540,
+      "pivot": "base-center",
+      "clearance_m_width_height": [
+        1.28,
+        2.12
+      ]
+    },
+    {
+      "id": "cargo-crate",
+      "kind": "mesh",
+      "label": "Cargo Crate",
+      "description": "A compact industrial prop with reinforced corners.",
+      "tags": [
+        "industrial",
+        "prop",
+        "crates"
+      ],
+      "blender": {
+        "path": "library/industrial-kit.blend",
+        "object": "Cargo Crate"
+      },
+      "glb": "exports/cargo-crate.glb",
+      "dimensions_m_xyz_blender": [
+        0.961,
+        0.961,
+        0.9
+      ],
+      "triangles": 864,
+      "pivot": "base-center"
+    }
+  ]
+}
