@@ -1,0 +1,26 @@
+{
+  "id": "river-driftwood",
+  "kind": "mesh",
+  "label": "River Driftwood",
+  "description": "A twisted fallen trunk with a hollow root flare, water-worn bark, exposed grain and splintered limbs.",
+  "tags": [
+    "river",
+    "driftwood",
+    "tree",
+    "riverbank",
+    "roots",
+    "wood"
+  ],
+  "blender": {
+    "path": "packs/river-driftwood/library/river-driftwood.blend",
+    "object": "River Driftwood"
+  },
+  "glb": "packs/river-driftwood/exports/river-driftwood.glb",
+  "dimensions_m_xyz_blender": [
+    5.1756,
+    1.997,
+    1.5346
+  ],
+  "triangles": 25908,
+  "pivot": "base-center"
+}

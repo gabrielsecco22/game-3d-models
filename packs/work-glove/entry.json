@@ -1,0 +1,26 @@
+{
+  "id": "work-glove",
+  "kind": "mesh",
+  "label": "Deck Work Glove",
+  "description": "Right-hand deck glove with worn split leather, a knuckle strip, striped cotton drill and a flared bound cuff.",
+  "tags": [
+    "glove",
+    "deck",
+    "marine",
+    "workwear",
+    "leather",
+    "hand"
+  ],
+  "blender": {
+    "path": "packs/work-glove/library/work-glove.blend",
+    "object": "Deck Work Glove"
+  },
+  "glb": "packs/work-glove/exports/work-glove.glb",
+  "dimensions_m_xyz_blender": [
+    0.16696,
+    0.26697,
+    0.05094
+  ],
+  "triangles": 23456,
+  "pivot": "base-center"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "sea-fan",
+  "kind": "mesh",
+  "label": "Purple Sea Fan",
+  "description": "Gorgonian with a flared holdfast, bowed violet branches and a network of fused, rose-tipped branchlets.",
+  "tags": [
+    "marine",
+    "coral",
+    "sea fan",
+    "gorgonian",
+    "reef",
+    "underwater"
+  ],
+  "blender": {
+    "path": "packs/sea-fan/library/sea-fan.blend",
+    "object": "Purple Sea Fan"
+  },
+  "glb": "packs/sea-fan/exports/sea-fan.glb",
+  "dimensions_m_xyz_blender": [
+    0.54454,
+    0.07495,
+    0.45938
+  ],
+  "triangles": 28714,
+  "pivot": "base-center"
+}

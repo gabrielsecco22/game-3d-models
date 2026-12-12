@@ -1,7 +1,18 @@
 # Game 3D Models
 
-An MIT-licensed modular industrial kit for 3D games. Each model has an editable
-Blender asset and a standalone GLB for import into game engines.
+Original MIT-licensed assets for 3D games, with editable Blender files,
+standalone GLBs and Python generators.
+
+| [Shore and vegetation](packs/README.md#coastal-and-freshwater-habitats) | [Ship machinery](packs/README.md#hull-engine-and-deck-machinery) | [Berths](packs/README.md#berth-boarding-and-markers) | [Crew](packs/README.md#crew-and-accessories) |
+| --- | --- | --- | --- |
+| ![Mangrove](packs/red-mangrove/preview.png) | ![Marine diesel](packs/marine-diesel/preview.png) | ![Mooring bitts](packs/mooring-bitts/preview.png) | ![Deckhand](packs/deckhand-bust/preview.png) |
+
+Browse the [model gallery](packs/README.md) for individual downloads, triangle
+counts and mounting points. The [research index in Portuguese](research/README.md)
+links each theme to example assets and external projects. For smaller downloads,
+choose a themed ZIP from the [releases](https://github.com/gabrielsecco22/game-3d-models/releases).
+
+## Modular industrial kit
 
 ![Four industrial components rendered in Blender](preview.png)
 
@@ -14,17 +25,19 @@ Blender asset and a standalone GLB for import into game engines.
 
 ## Use in Blender or a game engine
 
-- **Blender 4.5 LTS.** Open [industrial-kit.blend](library/industrial-kit.blend)
-  to inspect the models. To reuse them, add this repository's `library/` folder
-  under **Preferences → File Paths → Asset Libraries**, then drag an object
-  from the Asset Browser into your scene.
-- **Game engines.** Download and import the individual GLB files. Models have
-  UVs, simple material assignments and base-center pivots. The library uses
-  meters, Blender Z-up and glTF Y-up. The wall and door share a 2 m module
-  width. The nominal door opening is 1.28 m wide and 2.12 m high.
-- **Physics and performance.** Build collision shapes for your engine,
-  especially for the door opening. The initial kit ships one mesh per asset
-  with a single UV set and no separate LOD or collision meshes.
+- **Blender 4.5 LTS.** Add the extracted folder under **Preferences → File Paths →
+  Asset Libraries**. Each themed pack has its own `library/` folder. The four
+  industrial models share [industrial-kit.blend](library/industrial-kit.blend).
+- **Game engines.** Import the GLB for the model you need. Keep vertex colors
+  and embedded textures enabled. The sea fan requires `KHR_texture_transform`.
+  Dimensions use meters, with Z up in Blender and Y up in glTF.
+- **Placement.** Use the pivot in the catalog for each mesh. For example, put
+  the buoy origin at water level and the ferry fender origin against the wall.
+  The wall and door share a 2 m module width. The nominal door opening is
+  1.28 m wide and 2.12 m high.
+- **Runtime.** The exports are static meshes. Add character rigs, animations,
+  collision shapes and levels of detail in the target project. For distant
+  vegetation, budget for the modeled spines on the 56,998-triangle mandacaru.
 
 ## Use from an agent or tool
 
@@ -37,13 +50,23 @@ published files directly.
 
 ## Rebuild
 
-From the repository root with Blender 4.5 LTS on your PATH:
+With Blender 4.5 LTS on your PATH, rebuild an individual pack from the
+repository root. The first command regenerates the model, metadata and preview
+in that folder. The second rebuilds the industrial kit and indexes all packs.
 
 ```sh
+blender --background --factory-startup --python-exit-code 1 --python packs/mooring-bitts/tools/build.py
 blender --background --factory-startup --python-exit-code 1 --python tools/build.py
+```
+
+For a different adult mannequin, use the generator's height and build controls.
+The accepted ranges are 1.50–2.05 m and 0.86–1.18 respectively.
+
+```sh
+blender -b --factory-startup --python-exit-code 1 --python packs/crew-mannequin/tools/build.py -- --height 1.87 --build 1.08
 ```
 
 See [Game PBR Materials](https://github.com/gabrielsecco22/game-pbr-materials)
 for tileable surface textures and Blender materials.
 
-The models, scripts and preview in this repository are licensed under [MIT](LICENSE).
+The models, scripts and previews in this repository are licensed under [MIT](LICENSE).

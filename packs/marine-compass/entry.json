@@ -1,0 +1,25 @@
+{
+  "id": "marine-compass",
+  "kind": "mesh",
+  "label": "Marine Magnetic Compass",
+  "description": "Deck-mounted compass with a glazed dome, brass bezel, twin adjustment caps and a 16-point rose with one-degree graduations.",
+  "tags": [
+    "marine",
+    "bridge",
+    "compass",
+    "navigation",
+    "instrument"
+  ],
+  "blender": {
+    "path": "packs/marine-compass/library/marine-compass.blend",
+    "object": "Marine Magnetic Compass"
+  },
+  "glb": "packs/marine-compass/exports/marine-compass.glb",
+  "dimensions_m_xyz_blender": [
+    0.24,
+    0.24,
+    0.141
+  ],
+  "triangles": 23324,
+  "pivot": "base-center"
+}

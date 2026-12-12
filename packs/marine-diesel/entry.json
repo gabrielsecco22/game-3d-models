@@ -1,0 +1,26 @@
+{
+  "id": "marine-diesel",
+  "kind": "mesh",
+  "label": "Four-Cylinder Marine Diesel",
+  "description": "Compact inboard engine with a heat exchanger, belt drive, four injector lines and a 44.2 mm shaft socket facing +Y, 145 mm above the mounts.",
+  "tags": [
+    "marine",
+    "engine",
+    "inboard",
+    "diesel",
+    "propulsion",
+    "machinery"
+  ],
+  "blender": {
+    "path": "packs/marine-diesel/library/marine-diesel.blend",
+    "object": "Four-Cylinder Marine Diesel"
+  },
+  "glb": "packs/marine-diesel/exports/marine-diesel.glb",
+  "dimensions_m_xyz_blender": [
+    0.554,
+    0.8588,
+    0.6005
+  ],
+  "triangles": 25240,
+  "pivot": "base-center"
+}

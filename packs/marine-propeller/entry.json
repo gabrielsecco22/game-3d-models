@@ -1,0 +1,26 @@
+{
+  "id": "marine-propeller",
+  "kind": "mesh",
+  "label": "Three-Blade Bronze Marine Propeller",
+  "description": "Three swept bronze blades on a machined hub with a 44.2 mm bore. The 0.55 m diameter propeller spins about local +Y in Blender and -Z in glTF.",
+  "tags": [
+    "marine",
+    "propeller",
+    "boat",
+    "bronze",
+    "three-blade",
+    "propulsion"
+  ],
+  "blender": {
+    "path": "packs/marine-propeller/library/marine-propeller.blend",
+    "object": "Three-Blade Bronze Marine Propeller"
+  },
+  "glb": "packs/marine-propeller/exports/marine-propeller.glb",
+  "dimensions_m_xyz_blender": [
+    0.493511,
+    0.146,
+    0.455925
+  ],
+  "triangles": 23094,
+  "pivot": "shaft-center"
+}

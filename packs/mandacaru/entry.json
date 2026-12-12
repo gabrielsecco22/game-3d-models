@@ -1,0 +1,25 @@
+{
+  "id": "mandacaru",
+  "kind": "mesh",
+  "label": "Mandacaru",
+  "description": "Young Cereus jamacaru with six-ribbed stems, spine clusters and red fruit.",
+  "tags": [
+    "caatinga",
+    "brazil",
+    "cactus",
+    "vegetation",
+    "Cereus jamacaru"
+  ],
+  "blender": {
+    "path": "packs/mandacaru/library/mandacaru.blend",
+    "object": "Mandacaru"
+  },
+  "glb": "packs/mandacaru/exports/mandacaru.glb",
+  "dimensions_m_xyz_blender": [
+    2.127,
+    0.7257,
+    2.9939
+  ],
+  "triangles": 56998,
+  "pivot": "base-center"
+}

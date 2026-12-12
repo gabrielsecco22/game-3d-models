@@ -1,0 +1,26 @@
+{
+  "id": "red-mangrove",
+  "kind": "mesh",
+  "label": "Red Mangrove",
+  "description": "Young Rhizophora mangle with branching stilt roots, paired leaves and hanging propagules.",
+  "tags": [
+    "mangrove",
+    "coast",
+    "estuary",
+    "brazil",
+    "vegetation",
+    "Rhizophora mangle"
+  ],
+  "blender": {
+    "path": "packs/red-mangrove/library/red-mangrove.blend",
+    "object": "Red Mangrove"
+  },
+  "glb": "packs/red-mangrove/exports/red-mangrove.glb",
+  "dimensions_m_xyz_blender": [
+    3.3965,
+    2.3527,
+    3.3755
+  ],
+  "triangles": 27828,
+  "pivot": "base-center"
+}

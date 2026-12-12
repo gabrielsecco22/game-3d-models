@@ -1,0 +1,26 @@
+{
+  "id": "lake-cattail",
+  "kind": "mesh",
+  "label": "Lake Cattail",
+  "description": "Clump of broad-leaved cattails with folded blades, pale sheaths, pollen spikes and a ripe head opening to release its seeds.",
+  "tags": [
+    "lake",
+    "wetland",
+    "cattail",
+    "Typha",
+    "vegetation",
+    "freshwater"
+  ],
+  "blender": {
+    "path": "packs/lake-cattail/library/lake-cattail.blend",
+    "object": "Lake Cattail"
+  },
+  "glb": "packs/lake-cattail/exports/lake-cattail.glb",
+  "dimensions_m_xyz_blender": [
+    1.4979,
+    1.1814,
+    1.9647
+  ],
+  "triangles": 24928,
+  "pivot": "base-center"
+}

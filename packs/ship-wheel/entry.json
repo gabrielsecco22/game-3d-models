@@ -1,0 +1,25 @@
+{
+  "id": "ship-wheel",
+  "kind": "mesh",
+  "label": "Ship Wheel",
+  "description": "Five slotted stainless spokes, a molded grip with a center index, a spinner knob and a compass rose inlay. Steers around Blender Y or glTF Z.",
+  "tags": [
+    "marine",
+    "bridge",
+    "helm",
+    "steering wheel",
+    "spinner knob"
+  ],
+  "blender": {
+    "path": "packs/ship-wheel/library/ship-wheel.blend",
+    "object": "Ship Wheel"
+  },
+  "glb": "packs/ship-wheel/exports/ship-wheel.glb",
+  "dimensions_m_xyz_blender": [
+    0.42,
+    0.15737,
+    0.42
+  ],
+  "triangles": 23712,
+  "pivot": "shaft-center"
+}

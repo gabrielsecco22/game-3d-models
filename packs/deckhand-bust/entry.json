@@ -1,0 +1,27 @@
+{
+  "id": "deckhand-bust",
+  "kind": "mesh",
+  "label": "Deckhand Bust",
+  "description": "Stylized deckhand portrait with swept hair, a high bun, gold ear studs and a navy watch jacket with a compass badge.",
+  "tags": [
+    "crew",
+    "deckhand",
+    "bust",
+    "character",
+    "hair",
+    "face",
+    "maritime"
+  ],
+  "blender": {
+    "path": "packs/deckhand-bust/library/deckhand-bust.blend",
+    "object": "Deckhand Bust"
+  },
+  "glb": "packs/deckhand-bust/exports/deckhand-bust.glb",
+  "dimensions_m_xyz_blender": [
+    0.404,
+    0.2499,
+    0.4378
+  ],
+  "triangles": 28804,
+  "pivot": "base-center"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pampa-tussock",
+  "kind": "mesh",
+  "label": "Pampas Grass Tussock",
+  "description": "A tuft of Cortaderia selloana with arching blue-green blades, a straw skirt and wind-swept ivory plumes.",
+  "tags": [
+    "pampa",
+    "brazil",
+    "grass",
+    "vegetation",
+    "Cortaderia selloana"
+  ],
+  "blender": {
+    "path": "packs/pampa-tussock/library/pampa-tussock.blend",
+    "object": "Pampas Grass Tussock"
+  },
+  "glb": "packs/pampa-tussock/exports/pampa-tussock.glb",
+  "dimensions_m_xyz_blender": [
+    2.8455,
+    2.8914,
+    2.6531
+  ],
+  "triangles": 20190,
+  "pivot": "base-center"
+}

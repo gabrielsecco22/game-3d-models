@@ -1,0 +1,25 @@
+{
+  "id": "crew-lifevest",
+  "kind": "mesh",
+  "label": "Crew Life Vest",
+  "description": "Orange foam work vest with bound armholes, reflective shoulder patches, twin webbing belts and a utility pocket.",
+  "tags": [
+    "crew",
+    "life jacket",
+    "marine",
+    "workwear",
+    "flotation"
+  ],
+  "blender": {
+    "path": "packs/crew-lifevest/library/crew-lifevest.blend",
+    "object": "Crew Life Vest"
+  },
+  "glb": "packs/crew-lifevest/exports/crew-lifevest.glb",
+  "dimensions_m_xyz_blender": [
+    0.45574,
+    0.39003,
+    0.50027
+  ],
+  "triangles": 28560,
+  "pivot": "base-center"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pantanal-hyacinth",
+  "kind": "mesh",
+  "label": "Pantanal Water Hyacinth",
+  "description": "Floating Pontederia crassipes with swollen leaf stalks, lilac flowers and submerged roots. Place the origin on the water surface.",
+  "tags": [
+    "pantanal",
+    "brazil",
+    "wetland",
+    "vegetation",
+    "flower",
+    "aguapé",
+    "water hyacinth",
+    "Pontederia crassipes"
+  ],
+  "blender": {
+    "path": "packs/pantanal-hyacinth/library/pantanal-hyacinth.blend",
+    "object": "Pantanal Water Hyacinth"
+  },
+  "glb": "packs/pantanal-hyacinth/exports/pantanal-hyacinth.glb",
+  "dimensions_m_xyz_blender": [
+    0.2682,
+    0.2589,
+    0.3529
+  ],
+  "triangles": 14086,
+  "pivot": "waterline-center"
+}

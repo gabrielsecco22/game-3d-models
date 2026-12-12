@@ -1,0 +1,25 @@
+{
+  "id": "engine-telegraph",
+  "kind": "mesh",
+  "label": "Twin Engine Telegraph",
+  "description": "Bridge engine control with two ribbed grips, color-coded collars and graduated enamel quadrants.",
+  "tags": [
+    "nautical",
+    "ferry",
+    "bridge",
+    "throttle",
+    "engine control"
+  ],
+  "blender": {
+    "path": "packs/engine-telegraph/library/engine-telegraph.blend",
+    "object": "Twin Engine Telegraph"
+  },
+  "glb": "packs/engine-telegraph/exports/engine-telegraph.glb",
+  "dimensions_m_xyz_blender": [
+    0.228,
+    0.202,
+    0.22759
+  ],
+  "triangles": 20884,
+  "pivot": "base-center"
+}

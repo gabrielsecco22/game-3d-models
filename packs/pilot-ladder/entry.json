@@ -1,0 +1,25 @@
+{
+  "id": "pilot-ladder",
+  "kind": "mesh",
+  "label": "Pilot Ladder",
+  "description": "Suspended nine-step pilot ladder with paired manila ropes, steel thimbles, seized chocks, a hardwood spreader and four ribbed rubber steps.",
+  "tags": [
+    "marine",
+    "pilot transfer",
+    "boarding",
+    "rope",
+    "ladder"
+  ],
+  "blender": {
+    "path": "packs/pilot-ladder/library/pilot-ladder.blend",
+    "object": "Pilot Ladder"
+  },
+  "glb": "packs/pilot-ladder/exports/pilot-ladder.glb",
+  "dimensions_m_xyz_blender": [
+    1.8,
+    0.126,
+    3.2001
+  ],
+  "triangles": 29568,
+  "pivot": "suspension-center"
+}

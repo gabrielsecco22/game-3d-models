@@ -1,0 +1,25 @@
+{
+  "id": "barnacle-cluster",
+  "kind": "mesh",
+  "label": "Barnacle Cluster",
+  "description": "Thirteen acorn barnacles with ridged shell plates, recessed valves and two empty shells for marine hulls, rocks and pilings.",
+  "tags": [
+    "barnacles",
+    "marine",
+    "biofouling",
+    "hull",
+    "shells"
+  ],
+  "blender": {
+    "path": "packs/barnacle-cluster/library/barnacle-cluster.blend",
+    "object": "Barnacle Cluster"
+  },
+  "glb": "packs/barnacle-cluster/exports/barnacle-cluster.glb",
+  "dimensions_m_xyz_blender": [
+    0.060682,
+    0.039684,
+    0.016823
+  ],
+  "triangles": 27360,
+  "pivot": "base-center"
+}

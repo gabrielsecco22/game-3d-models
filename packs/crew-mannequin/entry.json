@@ -1,0 +1,26 @@
+{
+  "id": "crew-mannequin",
+  "kind": "mesh",
+  "label": "Crew Mannequin",
+  "description": "Adult A-pose mannequin in a navy deck coverall with a safety-orange yoke, reflective trim, cargo pockets and lace-up work boots.",
+  "tags": [
+    "crew",
+    "mannequin",
+    "maritime",
+    "coverall",
+    "A-pose",
+    "workwear"
+  ],
+  "blender": {
+    "path": "packs/crew-mannequin/library/crew-mannequin.blend",
+    "object": "Crew Mannequin"
+  },
+  "glb": "packs/crew-mannequin/exports/crew-mannequin.glb",
+  "dimensions_m_xyz_blender": [
+    1.20305,
+    0.34067,
+    1.78
+  ],
+  "triangles": 22570,
+  "pivot": "base-center"
+}

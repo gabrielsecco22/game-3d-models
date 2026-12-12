@@ -1,0 +1,1362 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-12",
+  "models": "https://github.com/gabrielsecco22/game-3d-models/blob/v0.2.0/catalog.json",
+  "materials": "https://github.com/gabrielsecco22/game-pbr-materials/blob/v0.2.0/catalog.json",
+  "topics": [
+    {
+      "id": "costa",
+      "group": "Georréplicas e biomas",
+      "label": "Águas costeiras, estuários e margens navegáveis",
+      "models": [
+        "red-mangrove"
+      ],
+      "materials": [
+        "tidal-sand"
+      ]
+    },
+    {
+      "id": "lagos",
+      "group": "Georréplicas e biomas",
+      "label": "Lagos e reservatórios",
+      "models": [
+        "lake-cattail",
+        "victoria-lily"
+      ],
+      "materials": []
+    },
+    {
+      "id": "rios",
+      "group": "Georréplicas e biomas",
+      "label": "Ambientes fluviais e águas interiores",
+      "models": [
+        "river-driftwood",
+        "pantanal-hyacinth"
+      ],
+      "materials": []
+    },
+    {
+      "id": "oceano",
+      "group": "Georréplicas e biomas",
+      "label": "Bioma oceânico e recifes",
+      "models": [
+        "sea-fan",
+        "barnacle-cluster"
+      ],
+      "materials": []
+    },
+    {
+      "id": "mata-atlantica",
+      "group": "Georréplicas e biomas",
+      "label": "Mata Atlântica",
+      "models": [
+        "atlantic-bromeliad",
+        "red-mangrove"
+      ],
+      "materials": []
+    },
+    {
+      "id": "amazonia",
+      "group": "Georréplicas e biomas",
+      "label": "Floresta Amazônica",
+      "models": [
+        "victoria-lily"
+      ],
+      "materials": []
+    },
+    {
+      "id": "caatinga",
+      "group": "Georréplicas e biomas",
+      "label": "Caatinga",
+      "models": [
+        "mandacaru"
+      ],
+      "materials": []
+    },
+    {
+      "id": "pantanal",
+      "group": "Georréplicas e biomas",
+      "label": "Pantanal",
+      "models": [
+        "pantanal-hyacinth"
+      ],
+      "materials": []
+    },
+    {
+      "id": "pampa",
+      "group": "Georréplicas e biomas",
+      "label": "Pampa e campos sulinos",
+      "models": [
+        "pampa-tussock"
+      ],
+      "materials": []
+    },
+    {
+      "id": "materiais",
+      "group": "Partes e máquinas",
+      "label": "Materiais e acabamentos",
+      "models": [
+        "mooring-bitts"
+      ],
+      "materials": [
+        "brushed-steel",
+        "cast-concrete",
+        "oiled-wood"
+      ]
+    },
+    {
+      "id": "chapas",
+      "group": "Partes e máquinas",
+      "label": "Chapas planas, dobradas e curvas",
+      "models": [
+        "hull-frame"
+      ],
+      "materials": [
+        "diamond-plate"
+      ]
+    },
+    {
+      "id": "corrosao",
+      "group": "Partes e máquinas",
+      "label": "Ferrugem e descascamento",
+      "models": [
+        "mooring-bitts"
+      ],
+      "materials": [
+        "weathered-marine-paint",
+        "hull-coating"
+      ]
+    },
+    {
+      "id": "cascos",
+      "group": "Partes e máquinas",
+      "label": "Formas de cascos de embarcações",
+      "models": [
+        "hull-frame"
+      ],
+      "materials": [
+        "hull-coating"
+      ]
+    },
+    {
+      "id": "estruturas",
+      "group": "Partes e máquinas",
+      "label": "Vigas, quilhas, cavernas e longarinas",
+      "models": [
+        "hull-frame"
+      ],
+      "materials": [
+        "brushed-steel"
+      ]
+    },
+    {
+      "id": "propulsao",
+      "group": "Partes e máquinas",
+      "label": "Motores, hélices, eixos e transmissões",
+      "models": [
+        "marine-diesel",
+        "shaft-coupling",
+        "marine-propeller"
+      ],
+      "materials": []
+    },
+    {
+      "id": "incrustacao",
+      "group": "Partes e máquinas",
+      "label": "Cracas, algas e bioincrustação",
+      "models": [
+        "barnacle-cluster"
+      ],
+      "materials": [
+        "hull-coating"
+      ]
+    },
+    {
+      "id": "corpos",
+      "group": "Humanos",
+      "label": "Corpos e variações de proporção",
+      "models": [
+        "crew-mannequin"
+      ],
+      "materials": []
+    },
+    {
+      "id": "roupas",
+      "group": "Humanos",
+      "label": "Roupas e equipamentos de convés",
+      "models": [
+        "crew-lifevest",
+        "pilot-cap",
+        "deck-helmet",
+        "work-glove"
+      ],
+      "materials": [
+        "safety-canvas"
+      ]
+    },
+    {
+      "id": "pele",
+      "group": "Humanos",
+      "label": "Pele e tatuagens",
+      "models": [
+        "sailor-hand"
+      ],
+      "materials": []
+    },
+    {
+      "id": "adornos",
+      "group": "Humanos",
+      "label": "Brincos e adornos",
+      "models": [
+        "jade-earring"
+      ],
+      "materials": []
+    },
+    {
+      "id": "maos",
+      "group": "Humanos",
+      "label": "Mãos, unhas e marcas de uso",
+      "models": [
+        "sailor-hand",
+        "work-glove"
+      ],
+      "materials": []
+    },
+    {
+      "id": "cabelos",
+      "group": "Humanos",
+      "label": "Cabelos",
+      "models": [
+        "deckhand-bust"
+      ],
+      "materials": []
+    },
+    {
+      "id": "rostos",
+      "group": "Humanos",
+      "label": "Rostos e expressões",
+      "models": [
+        "deckhand-bust"
+      ],
+      "materials": []
+    },
+    {
+      "id": "atracacao",
+      "group": "Simulação de praticagem",
+      "label": "Atracação, cais e defensas",
+      "models": [
+        "ferry-berth-pad",
+        "quay-fender",
+        "mooring-bitts",
+        "dock-ladder",
+        "deck-capstan"
+      ],
+      "materials": [
+        "diamond-plate"
+      ]
+    },
+    {
+      "id": "passadico",
+      "group": "Simulação de praticagem",
+      "label": "Passadiço e instrumentos",
+      "models": [
+        "engine-telegraph",
+        "marine-compass",
+        "ship-wheel",
+        "bridge-binoculars"
+      ],
+      "materials": []
+    },
+    {
+      "id": "sinalizacao",
+      "group": "Simulação de praticagem",
+      "label": "Balizamento e sinalização",
+      "models": [
+        "channel-buoy"
+      ],
+      "materials": []
+    },
+    {
+      "id": "frota",
+      "group": "Simulação de praticagem",
+      "label": "Frota e tráfego",
+      "models": [
+        "hull-frame",
+        "marine-propeller"
+      ],
+      "materials": []
+    },
+    {
+      "id": "ambiente",
+      "group": "Simulação de praticagem",
+      "label": "Ondas, maré e visibilidade",
+      "models": [
+        "channel-buoy"
+      ],
+      "materials": [
+        "tidal-sand"
+      ]
+    },
+    {
+      "id": "hidrografia",
+      "group": "Simulação de praticagem",
+      "label": "Batimetria e relevo submerso",
+      "models": [
+        "channel-shoal"
+      ],
+      "materials": []
+    },
+    {
+      "id": "portos",
+      "group": "Simulação de praticagem",
+      "label": "Portos e georreferenciamento",
+      "models": [
+        "quay-fender",
+        "dock-ladder"
+      ],
+      "materials": [
+        "cast-concrete"
+      ]
+    },
+    {
+      "id": "tripulacao",
+      "group": "Simulação de praticagem",
+      "label": "Tripulação e transferência do prático",
+      "models": [
+        "pilot-ladder",
+        "life-ring",
+        "crew-lifevest",
+        "deck-helmet"
+      ],
+      "materials": []
+    }
+  ],
+  "sources": [
+    {
+      "repo": "2Retr0/GodotOceanWaves",
+      "kind": "reference",
+      "topics": [
+        "oceano"
+      ],
+      "use": "Comparar como a velocidade e a direção do vento mudam a forma das ondas, a espuma nas cristas e os respingos em mar aberto.",
+      "license": "MIT",
+      "content": "Céu do Poly Haven sob CC0. Licenças específicas dos sons e da imagem de respingos não confirmadas.",
+      "evidence": "https://github.com/2Retr0/GodotOceanWaves#results",
+      "url": "https://github.com/2Retr0/GodotOceanWaves"
+    },
+    {
+      "repo": "agmmnn/awesome-blender",
+      "kind": "awesome",
+      "topics": [
+        "corpos",
+        "rostos",
+        "pele",
+        "cabelos",
+        "adornos",
+        "tripulacao",
+        "materiais",
+        "corrosao",
+        "incrustacao",
+        "roupas",
+        "costa",
+        "hidrografia"
+      ],
+      "use": "Encontrar o MPFB para personagens, o BlenderGIS para terreno e ferramentas de pintura e distribuição de objetos.",
+      "license": "CC0-1.0",
+      "content": "CC0 cobre a lista. Cada ferramenta e modelo tem termos próprios.",
+      "evidence": "https://github.com/agmmnn/awesome-blender#readme",
+      "url": "https://github.com/agmmnn/awesome-blender"
+    },
+    {
+      "repo": "alexderbin/sketch3d-blender-ground-cover",
+      "kind": "tool",
+      "topics": [
+        "pantanal",
+        "pampa",
+        "caatinga"
+      ],
+      "use": "Variar altura e densidade das gramíneas conforme a umidade, a sombra e o pisoteio. O projeto indica Blender 5.2.",
+      "license": "MIT",
+      "content": "O projeto não inclui modelos de solo. Texturas externas da ambientCG indicadas como CC0.",
+      "evidence": "https://github.com/alexderbin/sketch3d-blender-ground-cover#features",
+      "url": "https://github.com/alexderbin/sketch3d-blender-ground-cover"
+    },
+    {
+      "repo": "alexderbin/sketch3d-blender-plants",
+      "kind": "tool",
+      "topics": [
+        "mata-atlantica",
+        "amazonia",
+        "pantanal"
+      ],
+      "use": "Estudar a distribuição de árvores por umidade e sombra nas margens e simplificar as copas distantes. O projeto indica Blender 5.2.",
+      "license": "MIT",
+      "content": "Cascas opcionais da Poly Haven em CC0. Verificar o motor externo m_tree e os modelos gerados.",
+      "evidence": "https://github.com/alexderbin/sketch3d-blender-plants#features",
+      "url": "https://github.com/alexderbin/sketch3d-blender-plants"
+    },
+    {
+      "repo": "Ana-Monteiro-Leonel/Benthic_communities_in_Oceanic_islands",
+      "kind": "data",
+      "topics": [
+        "oceano"
+      ],
+      "use": "Ajustar a proporção de corais, algas e fundo exposto nos recifes de Noronha e do Atol das Rocas com a tabela S1.",
+      "license": "MIT",
+      "content": "O depósito de dados e scripts v1.0.0 no Zenodo indica MIT. Citar o DOI 10.5281/zenodo.21890794.",
+      "evidence": "https://github.com/Ana-Monteiro-Leonel/Benthic_communities_in_Oceanic_islands/blob/main/results/tables/Table_S1_relative_abundance.csv",
+      "url": "https://github.com/Ana-Monteiro-Leonel/Benthic_communities_in_Oceanic_islands"
+    },
+    {
+      "repo": "AntonPalmqvist/physically-based-api",
+      "kind": "data",
+      "topics": [
+        "materiais",
+        "corrosao"
+      ],
+      "use": "Consultar as cores em sRGB linear e a rugosidade do ferro fundido, do aço inox e da ferrugem para ajustar os materiais de cabeços de amarração.",
+      "license": "CC0-1.0",
+      "content": "A base de dados é CC0. O modelo da esfera usada nas prévias tem licença CC BY 4.0.",
+      "evidence": "https://github.com/AntonPalmqvist/physically-based-api#license",
+      "url": "https://github.com/AntonPalmqvist/physically-based-api"
+    },
+    {
+      "repo": "askender/awesome-gltf",
+      "kind": "awesome",
+      "topics": [
+        "materiais",
+        "estruturas",
+        "sinalizacao"
+      ],
+      "use": "Verificar com o glTF-Validator da Khronos se os arquivos GLB de boias e estruturas têm referências válidas a materiais e imagens.",
+      "license": "CC0-1.0",
+      "content": "O validador usa Apache-2.0. Cada modelo da coleção glTF Sample Assets indica sua licença.",
+      "evidence": "https://github.com/askender/awesome-gltf#validation",
+      "url": "https://github.com/askender/awesome-gltf"
+    },
+    {
+      "repo": "blender/blender",
+      "kind": "tool",
+      "topics": [
+        "maos"
+      ],
+      "use": "Usar Dirty Vertex Colors nas dobras dos dedos e no contorno das unhas, retocar a sujeira e verificar as cores de vértice ao reabrir o GLB.",
+      "license": "GPL-2.0-or-later (operador)",
+      "content": "O arquivo citado contém apenas código. Gerar a máscara no relevo da própria malha.",
+      "evidence": "https://github.com/blender/blender/blob/v4.5.17/scripts/startup/bl_operators/vertexpaint_dirt.py",
+      "url": "https://github.com/blender/blender"
+    },
+    {
+      "repo": "blutjens/awesome-forests",
+      "kind": "awesome",
+      "topics": [
+        "amazonia",
+        "mata-atlantica"
+      ],
+      "use": "Localizar estudos sobre dimensões de árvores e contornos de copas para variar a silhueta da mata e o tamanho das clareiras.",
+      "license": "CC0-1.0",
+      "content": "CC0 cobre a lista. Cada conjunto de medições, imagens e nuvens de pontos tem termos próprios.",
+      "evidence": "https://github.com/blutjens/awesome-forests#tree-crown-segmentation",
+      "url": "https://github.com/blutjens/awesome-forests"
+    },
+    {
+      "repo": "build123d/build123d",
+      "kind": "tool",
+      "topics": [
+        "chapas"
+      ],
+      "use": "Variar a espessura da chapa e o raio de dobra com BuildSheet para modelar tampas de caixas de convés e bandejas de cabos.",
+      "license": "Apache-2.0",
+      "content": "Licença do projeto. Usar desenhos próprios, sem incorporar ilustrações nem modelos de exemplo.",
+      "evidence": "https://github.com/build123d/build123d/blob/v0.14.0/docs/how_to/build_sheet.rst",
+      "url": "https://github.com/build123d/build123d"
+    },
+    {
+      "repo": "CadQuery/awesome-cadquery",
+      "kind": "awesome",
+      "topics": [
+        "chapas",
+        "estruturas",
+        "propulsao"
+      ],
+      "use": "Testar no CQ-editor variações de espessura e furação de chapas e consultar o CQ_Gears para modelar engrenagens de transmissão.",
+      "license": "CC0-1.0",
+      "content": "CQ-editor e CQ_Gears usam Apache-2.0. Conferir os termos de cada biblioteca de peças.",
+      "evidence": "https://github.com/CadQuery/awesome-cadquery#editors-and-ides",
+      "url": "https://github.com/CadQuery/awesome-cadquery"
+    },
+    {
+      "repo": "chesdenis/steb",
+      "kind": "reference",
+      "topics": [
+        "cascos",
+        "estruturas"
+      ],
+      "use": "Comparar as linhas de quilha e as seções de rebocadores e graneleiros para desenhar o casco e distribuir as cavernas.",
+      "license": "MIT",
+      "content": "Os projetos de exemplo são ilustrativos e estão sob MIT, com aviso de autoria e licença.",
+      "evidence": "https://github.com/chesdenis/steb/blob/ae9cbabf0ffc9118403efe44e8fafb8eb2b4a777/README.md#license",
+      "url": "https://github.com/chesdenis/steb"
+    },
+    {
+      "repo": "chrisleaman/awesome-coastal",
+      "kind": "awesome",
+      "topics": [
+        "oceano",
+        "hidrografia",
+        "costa"
+      ],
+      "use": "Analisar alturas e direções de ondas com Wavespectra e consultar a grade GEBCO para modelar o relevo submarino em escala regional.",
+      "license": "CC0-1.0",
+      "content": "Wavespectra usa MIT. A grade GEBCO exige crédito e é imprópria para navegação real.",
+      "evidence": "https://github.com/chrisleaman/awesome-coastal#global",
+      "url": "https://github.com/chrisleaman/awesome-coastal"
+    },
+    {
+      "repo": "ciresdem/cudem",
+      "kind": "tool",
+      "topics": [
+        "hidrografia",
+        "portos",
+        "costa"
+      ],
+      "use": "Gerar um GeoTIFF do canal com sondagens próprias no módulo waffles e separar as áreas medidas das interpoladas por uma máscara.",
+      "license": "MIT",
+      "content": "A licença MIT cobre o programa. Cada levantamento batimétrico tem condições próprias de uso.",
+      "evidence": "https://github.com/ciresdem/cudem/blob/main/docs/waffles.md",
+      "url": "https://github.com/ciresdem/cudem"
+    },
+    {
+      "repo": "costajohnt/CoralReefAR",
+      "kind": "tool",
+      "topics": [
+        "oceano"
+      ],
+      "use": "Comparar as cinco formas do gerador procedural de corais em Three.js com variações feitas no Blender.",
+      "license": "MIT",
+      "content": "A licença dos exemplos e recursos visuais não foi confirmada separadamente.",
+      "evidence": "https://github.com/costajohnt/CoralReefAR#readme",
+      "url": "https://github.com/costajohnt/CoralReefAR"
+    },
+    {
+      "repo": "curemagiclab-jp/awesome-vrm",
+      "kind": "awesome",
+      "topics": [
+        "rostos",
+        "corpos",
+        "cabelos"
+      ],
+      "use": "Encontrar a extensão VRM para Blender e comparar o movimento das pálpebras, da boca e da cabeça em diferentes motores de jogos.",
+      "license": "CC0-1.0",
+      "content": "CC0 cobre a lista. Modelos, dados e programas indicados têm termos próprios.",
+      "evidence": "https://github.com/curemagiclab-jp/awesome-vrm#core-libraries--sdk",
+      "url": "https://github.com/curemagiclab-jp/awesome-vrm"
+    },
+    {
+      "repo": "cyphalle/awesome-biodiversity-data",
+      "kind": "awesome",
+      "topics": [
+        "mata-atlantica",
+        "amazonia",
+        "caatinga",
+        "pantanal",
+        "pampa"
+      ],
+      "use": "Cruzar registros do GBIF com mapas de vegetação do MapBiomas para escolher espécies que ocorrem na região da cena.",
+      "license": "CC0-1.0",
+      "content": "CC0 abrange a lista. Conferir as licenças dos conjuntos de dados e de cada fotografia.",
+      "evidence": "https://github.com/cyphalle/awesome-biodiversity-data/blob/538b8b86162d1189a4832985d7bc05436300f3bf/README.md",
+      "url": "https://github.com/cyphalle/awesome-biodiversity-data"
+    },
+    {
+      "repo": "DBOSlab/floraR",
+      "kind": "tool",
+      "topics": [
+        "mata-atlantica",
+        "amazonia",
+        "caatinga",
+        "pantanal",
+        "pampa"
+      ],
+      "use": "Filtrar plantas por bioma e forma de vida, como os arbustos da Caatinga, e comparar folhas e flores para modelar espécies locais.",
+      "license": "MIT",
+      "content": "Lista oficial do Jardim Botânico do Rio de Janeiro em CC BY 4.0. Verificar fotos e textos à parte.",
+      "evidence": "https://github.com/DBOSlab/floraR/blob/c7d5e58b1de62782be9a105d189457d0170cd111/README.md#L206-L208",
+      "url": "https://github.com/DBOSlab/floraR"
+    },
+    {
+      "repo": "domlysz/BlenderGIS",
+      "kind": "tool",
+      "topics": [
+        "oceano",
+        "costa",
+        "hidrografia",
+        "portos",
+        "rios",
+        "lagos"
+      ],
+      "use": "Importar no Blender uma grade GeoTIFF em metros, tratar as lacunas e conferir o nível de referência das cotas negativas.",
+      "license": "GPL-3.0-or-later",
+      "content": "A GPL cobre o complemento. Verificar os direitos das grades e imagens importadas.",
+      "evidence": "https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid",
+      "url": "https://github.com/domlysz/BlenderGIS"
+    },
+    {
+      "repo": "edzop/bpyhullgen",
+      "kind": "reference",
+      "topics": [
+        "chapas",
+        "cascos",
+        "estruturas"
+      ],
+      "use": "Estudar no exemplo para Blender 3.1 como as chapas curvas do casco se encontram e como as longarinas se encaixam nas anteparas.",
+      "license": "GPL-2.0-or-later",
+      "content": "Os módulos declaram GPL. Não há confirmação de licença específica para modelos e imagens.",
+      "evidence": "https://github.com/edzop/bpyhullgen#documentation",
+      "url": "https://github.com/edzop/bpyhullgen"
+    },
+    {
+      "repo": "emannix/automating-the-assessment-of-biofouling",
+      "kind": "reference",
+      "topics": [
+        "corrosao",
+        "incrustacao"
+      ],
+      "use": "Observar a distribuição das incrustações e dos danos à pintura ao criar máscaras de cobertura do casco.",
+      "license": "Apache-2.0",
+      "content": "O registro do Figshare 26537158 v5 declara CC BY 4.0. Os autores pedem citação do artigo.",
+      "evidence": "https://github.com/emannix/automating-the-assessment-of-biofouling#readme",
+      "url": "https://github.com/emannix/automating-the-assessment-of-biofouling"
+    },
+    {
+      "repo": "FANTASMACODER/awesome-datasets-brasil",
+      "kind": "awesome",
+      "topics": [
+        "mata-atlantica",
+        "amazonia",
+        "caatinga",
+        "pantanal",
+        "pampa"
+      ],
+      "use": "Consultar a cobertura do solo no MapBiomas Brasil para distribuir vegetação, áreas alagadas e campos nas margens de cada bioma.",
+      "license": "CC0-1.0",
+      "content": "Os dados do MapBiomas usam CC BY 4.0 e exigem atribuição. As demais bases têm termos próprios.",
+      "evidence": "https://github.com/FANTASMACODER/awesome-datasets-brasil#geografia-clima-e-meio-ambiente-inpe-inmet-ibama-mapbiomas",
+      "url": "https://github.com/FANTASMACODER/awesome-datasets-brasil"
+    },
+    {
+      "repo": "ffunch/vrm-avatar-maker",
+      "kind": "tool",
+      "topics": [
+        "rostos"
+      ],
+      "use": "Comparar piscadas e movimentos da boca em VRM e GLB. Verificar as formas individuais no GLB e recriar as combinações de expressões no jogo.",
+      "license": "MIT",
+      "content": "Peças de avatar CC0 por item em ASSETS.md. Modelos de rosto e cabelo do MediaPipe sob Apache-2.0.",
+      "evidence": "https://github.com/ffunch/vrm-avatar-maker/blob/main/web/editor/editor.js#L1263-L1279",
+      "url": "https://github.com/ffunch/vrm-avatar-maker"
+    },
+    {
+      "repo": "FreeCAD/freecad.ship",
+      "kind": "tool",
+      "topics": [
+        "cascos",
+        "estruturas"
+      ],
+      "use": "Comparar áreas das seções transversais e volumes de um casco de referência no FreeCAD.",
+      "license": "LGPL-2.1",
+      "content": "Licença do módulo. A licença dos cascos de demonstração requer conferência.",
+      "evidence": "https://github.com/FreeCAD/freecad.ship#readme",
+      "url": "https://github.com/FreeCAD/freecad.ship"
+    },
+    {
+      "repo": "GixoXYZ/BlenderGBHTool",
+      "kind": "tool",
+      "topics": [
+        "cabelos"
+      ],
+      "use": "Estudar como desenhar tranças e cachos com curvas e renderizar mechas próprias para texturizar tiras de malha no jogo.",
+      "license": "GPL-2.0-or-later",
+      "content": "O autor indica o GitHub para estudo ou avaliação. Termos dos exemplos a confirmar.",
+      "evidence": "https://github.com/GixoXYZ/BlenderGBHTool#readme",
+      "url": "https://github.com/GixoXYZ/BlenderGBHTool"
+    },
+    {
+      "repo": "gokayfem/glsl-studies",
+      "kind": "reference",
+      "topics": [
+        "corrosao",
+        "incrustacao"
+      ],
+      "use": "Comparar as amostras de tinta descascada, ferrugem e colônias de cracas para desenhar máscaras de desgaste e relevo na linha-d’água.",
+      "license": "MIT",
+      "content": "A licença MIT inclui a documentação e as prévias. Há avisos separados para código de terceiros.",
+      "evidence": "https://github.com/gokayfem/glsl-studies#readme",
+      "url": "https://github.com/gokayfem/glsl-studies"
+    },
+    {
+      "repo": "havan/SeaCraft",
+      "kind": "tool",
+      "topics": [
+        "cascos"
+      ],
+      "use": "Variar boca e calado em um casco simétrico de deslocamento e exportar a própria geometria em OBJ com eixo Z para cima.",
+      "license": "GPL-3.0-or-later",
+      "content": "Não foi confirmada licença específica para redistribuir os cascos de exemplo sob MIT.",
+      "evidence": "https://github.com/havan/SeaCraft#parametric-hull-generation",
+      "url": "https://github.com/havan/SeaCraft"
+    },
+    {
+      "repo": "hge-iph/BHO2MGB",
+      "kind": "tool",
+      "topics": [
+        "rios"
+      ],
+      "use": "Estudar o exemplo do rio Carinhanha no QGIS para conectar afluentes ao curso principal conforme a rede hidrográfica da ANA.",
+      "license": "GPL-3.0",
+      "content": "A ANA informa acesso livre à BHO 6. A ficha não explicita licença de redistribuição.",
+      "evidence": "https://github.com/hge-iph/BHO2MGB/blob/main/docs/pt/index.md",
+      "url": "https://github.com/hge-iph/BHO2MGB"
+    },
+    {
+      "repo": "hydrostat/hydroDataBR",
+      "kind": "tool",
+      "topics": [
+        "rios",
+        "hidrografia"
+      ],
+      "use": "Consultar os perfis transversais de 2.842 estações da ANA para esboçar o leito de rios brasileiros em pontos de medição.",
+      "license": "MIT",
+      "content": "A licença MIT cobre o pacote. A licença de redistribuição dos perfis da ANA não foi confirmada.",
+      "evidence": "https://github.com/hydrostat/hydroDataBR/blob/main/data-optional/ana_cross_section_vertices_2026-06_README.md",
+      "url": "https://github.com/hydrostat/hydroDataBR"
+    },
+    {
+      "repo": "ItsAshn/godot-motion-matching",
+      "kind": "tool",
+      "topics": [
+        "tripulacao"
+      ],
+      "use": "Estudar a detecção do apoio dos pés para prender as botas ao convés móvel durante o balanço da lancha.",
+      "license": "MIT",
+      "content": "O projeto não inclui animações. O usuário fornece um personagem GLB para a demonstração.",
+      "evidence": "https://github.com/ItsAshn/godot-motion-matching/blob/main/docs/GUIDE.md#L64-L76",
+      "url": "https://github.com/ItsAshn/godot-motion-matching"
+    },
+    {
+      "repo": "jammyfu/awesome-game-assets",
+      "kind": "awesome",
+      "topics": [
+        "rios",
+        "hidrografia",
+        "ambiente"
+      ],
+      "use": "Estudar no Waterways para Godot como criar rios com curvas de Bézier e representar correnteza e espuma junto a obstáculos.",
+      "license": "CC0-1.0",
+      "content": "O código do Waterways é MIT. Verificar as licenças de imagens, texturas e cenas separadamente.",
+      "evidence": "https://github.com/jammyfu/awesome-game-assets#vfx-particles--shaders",
+      "url": "https://github.com/jammyfu/awesome-game-assets"
+    },
+    {
+      "repo": "jchisholm59/ais-monitor",
+      "kind": "reference",
+      "topics": [
+        "frota"
+      ],
+      "use": "Comparar as silhuetas de balsa, rebocador e lancha de prático em vistas laterais, variando o comprimento e a boca.",
+      "license": "MIT",
+      "content": "O projeto credita os modelos do Sketchfab sob CC BY 4.0. Fotos e dados AIS têm termos próprios.",
+      "evidence": "https://github.com/jchisholm59/ais-monitor/blob/main/CREDITS.md",
+      "url": "https://github.com/jchisholm59/ais-monitor"
+    },
+    {
+      "repo": "JingQF/Awesome-Ship-Model",
+      "kind": "awesome",
+      "topics": [
+        "cascos"
+      ],
+      "use": "Encontrar o ShipSlicer3D para comparar as seções transversais de um casco próprio exportado do Blender em STL fechado.",
+      "license": "GPL-3.0",
+      "content": "A licença da lista não comprova direitos sobre os modelos e as seções do SIMMAN.",
+      "evidence": "https://github.com/JingQF/Awesome-Ship-Model#database",
+      "url": "https://github.com/JingQF/Awesome-Ship-Model"
+    },
+    {
+      "repo": "kvos/CoastSat",
+      "kind": "tool",
+      "topics": [
+        "costa"
+      ],
+      "use": "Extrair a linha d’água de praias arenosas em GeoJSON e conferir a maré da imagem antes de traçar curvas no Blender.",
+      "license": "GPL-3.0",
+      "content": "Verificar separadamente os termos das imagens Landsat e Sentinel-2 e das marés FES2022.",
+      "evidence": "https://github.com/kvos/CoastSat/blob/master/example.py",
+      "url": "https://github.com/kvos/CoastSat"
+    },
+    {
+      "repo": "luismmontilla/awesome-coral-research",
+      "kind": "awesome",
+      "topics": [
+        "oceano"
+      ],
+      "use": "Consultar o Allen Coral Atlas para delimitar manchas de recife e o OBIS para conferir as espécies registradas em cada área.",
+      "license": "CC-BY-4.0",
+      "content": "A licença cobre a lista. Mapas, fotos e modelos seguem os termos das fontes indicadas.",
+      "evidence": "https://github.com/luismmontilla/awesome-coral-research#datasets",
+      "url": "https://github.com/luismmontilla/awesome-coral-research"
+    },
+    {
+      "repo": "makehumancommunity/makehuman-static-website",
+      "kind": "reference",
+      "topics": [
+        "adornos",
+        "maos"
+      ],
+      "use": "Comparar argolas, brincos de pérola, articulações dos dedos e unhas curtas no catálogo e conferir a licença de cada peça.",
+      "license": "Não confirmada",
+      "content": "O catálogo indica CC0 para hands01, bodyparts04 e jewelry01. As peças de jewelry02 são CC BY.",
+      "evidence": "https://github.com/makehumancommunity/makehuman-static-website/tree/master/content/Assets/AssetPacks",
+      "url": "https://github.com/makehumancommunity/makehuman-static-website"
+    },
+    {
+      "repo": "makehumancommunity/mpfb2",
+      "kind": "tool",
+      "topics": [
+        "corpos",
+        "roupas",
+        "pele",
+        "maos"
+      ],
+      "use": "Variar as proporções do corpo, reajustar o esqueleto e as roupas e testar tatuagens em camadas e materiais separados para as unhas.",
+      "license": "GPL-3.0-or-later",
+      "content": "Os recursos gráficos incluídos são CC0. Conferir os itens dos pacotes externos.",
+      "evidence": "https://github.com/makehumancommunity/mpfb2/blob/master/docs/services/humanservice.md",
+      "url": "https://github.com/makehumancommunity/mpfb2"
+    },
+    {
+      "repo": "mapbiomas/brazil-amazon",
+      "kind": "reference",
+      "topics": [
+        "amazonia"
+      ],
+      "use": "Comparar os mosaicos anuais do Sentinel-2 com a cobertura mapeada a 10 m para situar clareiras e trechos de mata junto aos rios.",
+      "license": "Não confirmada",
+      "evidence": "https://github.com/mapbiomas/brazil-amazon/blob/dca55feb1721ea2dbbaa4e18d1f7ace1258a6a15/lulc_10m_sentinel/collection-4/README.md#L42-L49",
+      "content": "Mapas do MapBiomas Brasil sob CC BY 4.0. Citar a coleção e conferir os termos das imagens de origem.",
+      "url": "https://github.com/mapbiomas/brazil-amazon"
+    },
+    {
+      "repo": "mapbiomas/brazil-atlantic-forest",
+      "kind": "reference",
+      "topics": [
+        "mata-atlantica",
+        "costa"
+      ],
+      "use": "Distinguir restinga arbórea (49) de herbácea (50) na planície costeira para variar a altura da vegetação vista do mar.",
+      "license": "Não confirmada",
+      "content": "Mapas do MapBiomas Brasil sob CC BY 4.0. Citar a coleção e conferir os termos das imagens de origem.",
+      "evidence": "https://github.com/mapbiomas/brazil-atlantic-forest/blob/105bbbae4ce90109c7ce7e42c850ae1ca04b9291/lulc_10m_sentinel/collection_04/p09/09-10_AddsWoodedSandbank.js#L3-L10",
+      "url": "https://github.com/mapbiomas/brazil-atlantic-forest"
+    },
+    {
+      "repo": "mapbiomas/brazil-caatinga",
+      "kind": "reference",
+      "topics": [
+        "caatinga"
+      ],
+      "use": "Comparar as formações savânicas e florestais da coleção 10 para variar o espaçamento entre copas nas margens dos rios.",
+      "license": "GPL-3.0",
+      "content": "Mapas do MapBiomas Brasil sob CC BY 4.0. Citar a coleção e conferir os termos das imagens de origem.",
+      "evidence": "https://github.com/mapbiomas/brazil-caatinga/blob/852c7d7d30a2479a9b540cb180f2cbdd83cedd1c/README.md#L28-L44",
+      "url": "https://github.com/mapbiomas/brazil-caatinga"
+    },
+    {
+      "repo": "mapbiomas/brazil-coastal-zone",
+      "kind": "reference",
+      "topics": [
+        "costa",
+        "oceano",
+        "mata-atlantica"
+      ],
+      "use": "Localizar praias, manguezais e recifes rasos do litoral brasileiro com os mapas de 30 m da Coleção 11 do MapBiomas.",
+      "license": "Não confirmada",
+      "content": "Mapas sob CC BY 4.0. Citar MapBiomas, coleção e fonte, indicando eventuais alterações.",
+      "evidence": "https://github.com/mapbiomas/brazil-coastal-zone/tree/main/Landsat_30m/Mapbiomas11",
+      "url": "https://github.com/mapbiomas/brazil-coastal-zone"
+    },
+    {
+      "repo": "mapbiomas/brazil-pampa",
+      "kind": "reference",
+      "topics": [
+        "pampa"
+      ],
+      "use": "Usar a coleção 11 de 30 m para distinguir campos e banhados na Lagoa dos Patos e tratar o limite das marismas (84) como experimental.",
+      "license": "GPL-3.0",
+      "content": "Mapas do MapBiomas Brasil sob CC BY 4.0. Citar a coleção e conferir os termos das imagens de origem.",
+      "evidence": "https://github.com/mapbiomas/brazil-pampa/tree/e4d5ce45796b1f0feb7d63ab568dfeb987d9b60b/lulc_30m_landsat/collection_11",
+      "url": "https://github.com/mapbiomas/brazil-pampa"
+    },
+    {
+      "repo": "mapbiomas/brazil-pantanal",
+      "kind": "reference",
+      "topics": [
+        "pantanal"
+      ],
+      "use": "Comparar os meses de inundação na planície do Paraguai para criar versões de cheia e seca dos campos e das savanas.",
+      "license": "Não confirmada",
+      "content": "Mapas do MapBiomas Brasil sob CC BY 4.0. Citar a coleção e conferir os termos das imagens de origem.",
+      "evidence": "https://github.com/mapbiomas/brazil-pantanal/blob/9f7e3b0e6c770c483edb4915e6478ed28820b74e/lulc_30m_landsat/collection_11/p03_post_classification/p07_include_wetland.js#L3-L19",
+      "url": "https://github.com/mapbiomas/brazil-pantanal"
+    },
+    {
+      "repo": "mapbiomas/user-toolkit",
+      "kind": "tool",
+      "topics": [
+        "lagos",
+        "rios",
+        "amazonia",
+        "pantanal"
+      ],
+      "use": "Comparar margens de reservatórios no MapBiomas Água 5 e localizar florestas alagáveis na classe 6 da coleção Pan-Amazônia 6.",
+      "license": "MIT",
+      "content": "Mapas sob CC BY 4.0. Citar MapBiomas, coleção e fonte, indicando eventuais alterações.",
+      "evidence": "https://github.com/mapbiomas/user-toolkit#readme",
+      "url": "https://github.com/mapbiomas/user-toolkit"
+    },
+    {
+      "repo": "mapbox/delatin",
+      "kind": "tool",
+      "topics": [
+        "hidrografia"
+      ],
+      "use": "Triangular uma grade de cotas do fundo com limite de erro vertical para manter mais detalhes nas bordas do canal.",
+      "license": "ISC",
+      "content": "A licença cobre a ferramenta. Usar grades próprias ou autorizadas para gerar as malhas.",
+      "evidence": "https://github.com/mapbox/delatin",
+      "url": "https://github.com/mapbox/delatin"
+    },
+    {
+      "repo": "maria-korosteleva/GarmentCode",
+      "kind": "tool",
+      "topics": [
+        "roupas"
+      ],
+      "use": "Criar um molde próprio de camiseta para duas medidas de tórax e comparar o caimento das mangas e o ajuste das cavas.",
+      "license": "MIT",
+      "content": "GarmentCodeData v2 sob CC BY 4.0. Direitos de outras imagens e malhas não confirmados.",
+      "evidence": "https://github.com/maria-korosteleva/GarmentCode/blob/main/docs/Running_garmentcode.md",
+      "url": "https://github.com/maria-korosteleva/GarmentCode"
+    },
+    {
+      "repo": "mathLab/BladeX",
+      "kind": "tool",
+      "topics": [
+        "propulsao"
+      ],
+      "use": "Variar a largura e o passo da pá ao longo do raio e distribuir cópias a intervalos iguais em torno do eixo da hélice.",
+      "license": "MIT",
+      "content": "A licença MIT cobre o programa e a documentação. Não se confirmou a licença das malhas de teste.",
+      "evidence": "https://github.com/mathLab/BladeX/blob/master/bladex/propeller.py",
+      "url": "https://github.com/mathLab/BladeX"
+    },
+    {
+      "repo": "meadiode/cq_gears",
+      "kind": "tool",
+      "topics": [
+        "propulsao"
+      ],
+      "use": "Desenhar o par de engrenagens de um redutor com o gerador de perfis helicoidais do CadQuery.",
+      "license": "Apache-2.0",
+      "content": "Licença do código. Verificar os termos dos exemplos de montagem.",
+      "evidence": "https://github.com/meadiode/cq_gears#readme",
+      "url": "https://github.com/meadiode/cq_gears"
+    },
+    {
+      "repo": "MiguelDLM/Procedural-plant-generator",
+      "kind": "tool",
+      "topics": [
+        "amazonia",
+        "mata-atlantica",
+        "caatinga",
+        "pampa"
+      ],
+      "use": "Estudar no Blender as raízes de sumaúmas e mangues, as costelas de cactos e as plumas de capim-dos-pampas para criar malhas próprias.",
+      "license": "GPL-3.0-or-later",
+      "content": "Arquivos em presets/ sob CC BY 4.0. O autor permite uso comercial das malhas e texturas geradas.",
+      "evidence": "https://github.com/MiguelDLM/Procedural-plant-generator#license--commercial-use",
+      "url": "https://github.com/MiguelDLM/Procedural-plant-generator"
+    },
+    {
+      "repo": "Mikhus/canvas-gauges",
+      "kind": "tool",
+      "topics": [
+        "passadico"
+      ],
+      "use": "Variar a espessura da agulha, as divisões e o contraste num arco de 250° antes de modelar um indicador de leme.",
+      "license": "MIT",
+      "content": "MIT para o código. Criar a arte dos mostradores sem incorporar imagens dos exemplos.",
+      "evidence": "https://github.com/Mikhus/canvas-gauges/blob/master/examples/radial-component.html#L66-L93",
+      "url": "https://github.com/Mikhus/canvas-gauges"
+    },
+    {
+      "repo": "mlightcad/awesome-cad",
+      "kind": "awesome",
+      "topics": [
+        "cascos"
+      ],
+      "use": "Usar o FreeCAD com o módulo Ship para comparar as áreas das seções transversais de um casco próprio da proa à popa.",
+      "license": "MIT",
+      "content": "O módulo Ship usa LGPL-2.1. A licença dos cascos de exemplo não foi confirmada.",
+      "evidence": "https://github.com/mlightcad/awesome-cad#desktop-3d-cad",
+      "url": "https://github.com/mlightcad/awesome-cad"
+    },
+    {
+      "repo": "monocilindro/Awesome-Hydrospatial",
+      "kind": "awesome",
+      "topics": [
+        "hidrografia"
+      ],
+      "use": "Localizar o QC Tools para conferir falhas em grades de profundidade antes de modelar bancos e canais.",
+      "license": "GPL-3.0",
+      "content": "A licença da lista não abrange cartas, sondagens ou programas externos.",
+      "evidence": "https://github.com/monocilindro/Awesome-Hydrospatial#quality-control--quality-assurance",
+      "url": "https://github.com/monocilindro/Awesome-Hydrospatial"
+    },
+    {
+      "repo": "mrachinskiy/jewelcraft",
+      "kind": "tool",
+      "topics": [
+        "adornos"
+      ],
+      "use": "Estudar o espaçamento entre pedras e a posição das garras para modelar brincos de argola no Blender 4.5.",
+      "license": "GPL-3.0-or-later",
+      "content": "Sem licença separada confirmada para as malhas de pedras, imagens e tabelas de ligas.",
+      "evidence": "https://github.com/mrachinskiy/jewelcraft#readme",
+      "url": "https://github.com/mrachinskiy/jewelcraft"
+    },
+    {
+      "repo": "nvkelso/natural-earth-vector",
+      "kind": "data",
+      "topics": [
+        "lagos",
+        "rios",
+        "costa"
+      ],
+      "use": "Traçar o contorno regional de costa, lagos e rios na escala 1:10 milhões. Para cais e margens próximas, buscar detalhe local.",
+      "license": "Não confirmada",
+      "content": "Dados em domínio público segundo o Natural Earth.",
+      "evidence": "https://github.com/nvkelso/natural-earth-vector#readme",
+      "url": "https://github.com/nvkelso/natural-earth-vector"
+    },
+    {
+      "repo": "olatunde85/3d-gen",
+      "kind": "reference",
+      "topics": [
+        "corpos",
+        "maos"
+      ],
+      "use": "Reabrir o GLB no Blender, procurar vértices sem peso e conferir se a mão oposta fica parada ao erguer um braço. Repetir em cada malha.",
+      "license": "MIT",
+      "content": "Dados indicados do MakeHuman sob CC0. A CMU restringe a revenda direta das capturas de movimento.",
+      "evidence": "https://github.com/olatunde85/3d-gen/blob/main/scripts/blender_rig_check.py",
+      "url": "https://github.com/olatunde85/3d-gen"
+    },
+    {
+      "repo": "Open-Environmental-Science/awesome-open-hydrology",
+      "kind": "awesome",
+      "topics": [
+        "rios"
+      ],
+      "use": "Localizar o Landlab para simular erosão das margens e o PyVista para conferir a malha do vale antes da importação no Blender.",
+      "license": "CC0-1.0",
+      "content": "A dedicação CC0 vale para a lista. Consultar os termos de cada projeto e conjunto de dados.",
+      "evidence": "https://github.com/Open-Environmental-Science/awesome-open-hydrology#software",
+      "url": "https://github.com/Open-Environmental-Science/awesome-open-hydrology"
+    },
+    {
+      "repo": "opopina/fashioncraft",
+      "kind": "tool",
+      "topics": [
+        "roupas",
+        "corpos"
+      ],
+      "use": "Estudar o colete da versão alfa, exportar uma peça própria em GLB com esqueleto e verificar os ombros no Blender ao erguer os braços.",
+      "license": "MIT",
+      "content": "Malhas e pesos do MakeHuman sob CC0. Calibração do Anny sob Apache-2.0.",
+      "evidence": "https://github.com/opopina/fashioncraft#readme",
+      "url": "https://github.com/opopina/fashioncraft"
+    },
+    {
+      "repo": "osmlab/awesome-openstreetmap",
+      "kind": "awesome",
+      "topics": [
+        "portos",
+        "sinalizacao"
+      ],
+      "use": "Localizar o Taginfo e o Overpass Turbo para conferir a posição de píeres, tanques e balizas registrados no OpenStreetMap.",
+      "license": "CC0-1.0",
+      "content": "Lista CC0. Logotipo sob CC BY-SA 3.0 e dados do OpenStreetMap sob ODbL 1.0.",
+      "evidence": "https://github.com/osmlab/awesome-openstreetmap#web-tools",
+      "url": "https://github.com/osmlab/awesome-openstreetmap"
+    },
+    {
+      "repo": "osrf/vrx",
+      "kind": "reference",
+      "topics": [
+        "atracacao",
+        "sinalizacao"
+      ],
+      "use": "Testar se o piloto distingue vagas vizinhas pela forma e pela cor das placas durante a aproximação.",
+      "license": "Apache-2.0",
+      "content": "A licença do código foi verificada. Os direitos sobre malhas e texturas do píer estão em aberto.",
+      "evidence": "https://github.com/osrf/vrx/blob/jazzy/vrx_gz/src/ScanDockScoringPlugin.hh#L47-L61",
+      "url": "https://github.com/osrf/vrx"
+    },
+    {
+      "repo": "princeton-vl/infinigen",
+      "kind": "tool",
+      "topics": [
+        "oceano"
+      ],
+      "use": "Estudar o exemplo CoralFactory para variar o relevo de colônias de coral e salvar cada modelo em um arquivo .blend.",
+      "license": "BSD-3-Clause",
+      "content": "Licença específica das malhas e texturas geradas não confirmada.",
+      "evidence": "https://github.com/princeton-vl/infinigen/blob/main/docs/source/GeneratingIndividualAssets.md",
+      "url": "https://github.com/princeton-vl/infinigen"
+    },
+    {
+      "repo": "prozessor13/seamap",
+      "kind": "tool",
+      "topics": [
+        "sinalizacao"
+      ],
+      "use": "Conferir as mudanças de cor de um farol ao cruzar os limites angulares dos setores de luz em uma cena de teste.",
+      "license": "MIT",
+      "content": "Ícones freenauticalchart sob GPL-3.0. Dados de OSM, GEBCO e EMODnet têm termos próprios.",
+      "evidence": "https://github.com/prozessor13/seamap#license",
+      "url": "https://github.com/prozessor13/seamap"
+    },
+    {
+      "repo": "robbievanleeuwen/section-properties",
+      "kind": "tool",
+      "topics": [
+        "estruturas"
+      ],
+      "use": "Desenhar vigas-caixão e longarinas com perfil de bulbo, variando a espessura e o raio da seção antes de extrudar no Blender.",
+      "license": "MIT",
+      "content": "A licença cobre a biblioteca. Usar medidas próprias para gerar os perfis.",
+      "evidence": "https://github.com/robbievanleeuwen/section-properties/blob/1e12d48b3ccb9ee1b7df8e2ac357c633cc004bdf/src/sectionproperties/pre/library/steel_sections.py#L1461-L1594",
+      "url": "https://github.com/robbievanleeuwen/section-properties"
+    },
+    {
+      "repo": "RodZill4/material-maker",
+      "kind": "tool",
+      "topics": [
+        "materiais"
+      ],
+      "use": "Criar uma textura antiderrapante para o convés e ligar os mapas PNG de relevo e rugosidade ao material no Blender.",
+      "license": "MIT",
+      "content": "Os autores escolhem a licença de cada material da galeria entre CC0, CC BY e CC BY-SA.",
+      "evidence": "https://github.com/RodZill4/material-maker/blob/master/material_maker/doc/export.rst#blender",
+      "url": "https://github.com/RodZill4/material-maker"
+    },
+    {
+      "repo": "ros-maritime/awesome-maritime-robotics",
+      "kind": "awesome",
+      "topics": [
+        "atracacao",
+        "sinalizacao",
+        "portos",
+        "frota",
+        "ambiente"
+      ],
+      "use": "Localizar VRX e asv_wave_sim para comparar a visibilidade do pontão e das boias durante o balanço da embarcação.",
+      "license": "MIT",
+      "content": "O código do VRX usa Apache-2.0. Conferir as licenças das malhas e texturas por item.",
+      "evidence": "https://github.com/ros-maritime/awesome-maritime-robotics#gazebo",
+      "url": "https://github.com/ros-maritime/awesome-maritime-robotics"
+    },
+    {
+      "repo": "rpipeau3d/Sim.B.A.D",
+      "kind": "reference",
+      "topics": [
+        "atracacao"
+      ],
+      "use": "Comparar respostas lineares e não lineares para animar a compressão e a recuperação de defensas de borracha.",
+      "license": "GPL-3.0",
+      "content": "O autor cita dados da literatura. Não há confirmação de licença própria das planilhas e figuras.",
+      "evidence": "https://github.com/rpipeau3d/Sim.B.A.D/blob/Prime/README.md#L31-L43",
+      "url": "https://github.com/rpipeau3d/Sim.B.A.D"
+    },
+    {
+      "repo": "sacridini/Awesome-Geospatial",
+      "kind": "awesome",
+      "topics": [
+        "costa",
+        "rios",
+        "lagos",
+        "portos",
+        "hidrografia"
+      ],
+      "use": "Importar elevações em GeoTIFF e contornos de margens em Shapefile com Blender GIS para modelar o relevo ao redor dos portos.",
+      "license": "CC0-1.0",
+      "content": "O código do Blender GIS usa GPL-3.0. Conferir os termos de cada mapa e arquivo de elevação.",
+      "evidence": "https://github.com/sacridini/Awesome-Geospatial#visualization",
+      "url": "https://github.com/sacridini/Awesome-Geospatial"
+    },
+    {
+      "repo": "samapriya/awesome-gee-community-datasets",
+      "kind": "awesome",
+      "topics": [
+        "lagos"
+      ],
+      "use": "Consultar os contornos do HydroLAKES e as profundidades estimadas do GLOBathy para esboçar o fundo de lagos e reservatórios.",
+      "license": "CC-BY-4.0",
+      "content": "As licenças variam por conjunto de dados. Consultar o produto e a versão antes de usar as grades.",
+      "evidence": "https://github.com/samapriya/awesome-gee-community-datasets/blob/master/docs/projects/globathy.md",
+      "url": "https://github.com/samapriya/awesome-gee-community-datasets"
+    },
+    {
+      "repo": "selva-lab-repo/TALLO",
+      "kind": "data",
+      "topics": [
+        "amazonia"
+      ],
+      "use": "Filtrar árvores amazônicas por coordenadas e espécie para variar altura, diâmetro do tronco e raio da copa em proporções observadas.",
+      "license": "GPL-3.0",
+      "content": "Tallo 1.0.0 no Zenodo sob CC BY 4.0. Citar Jucker et al. (2022) e 10.5281/zenodo.6637599.",
+      "evidence": "https://github.com/selva-lab-repo/TALLO",
+      "url": "https://github.com/selva-lab-repo/TALLO"
+    },
+    {
+      "repo": "Shanthika/Awesome-3D-Garments",
+      "kind": "awesome",
+      "topics": [
+        "roupas",
+        "corpos",
+        "tripulacao"
+      ],
+      "use": "Comparar o caimento de camisas e calças em diferentes corpos no GarmentCodeData para desenhar moldes próprios de uniformes.",
+      "license": "Não confirmada",
+      "content": "A ETH indica CC BY 4.0 para os dados do GarmentCodeData v2. Atribuir a fonte ao reutilizá-los.",
+      "evidence": "https://github.com/Shanthika/Awesome-3D-Garments#7-garmentcodedata",
+      "url": "https://github.com/Shanthika/Awesome-3D-Garments"
+    },
+    {
+      "repo": "SINTEF/FEEMS",
+      "kind": "reference",
+      "topics": [
+        "propulsao"
+      ],
+      "use": "Organizar motor principal, caixa redutora, embreagem, eixo e hélice no Blender a partir do esquema de propulsão mecânica do FEEMS.",
+      "license": "MIT (feems), Apache-2.0 (MachSysS e RunFeemsSim)",
+      "content": "Esquema de componentes do pacote feems. A licença dos dados externos deve ser verificada à parte.",
+      "evidence": "https://github.com/SINTEF/FEEMS/blob/main/feems/README.md#2-mechanical-propulsion-system",
+      "url": "https://github.com/SINTEF/FEEMS"
+    },
+    {
+      "repo": "stevinz/awesome-game-engine-dev",
+      "kind": "awesome",
+      "topics": [
+        "materiais",
+        "chapas",
+        "corrosao"
+      ],
+      "use": "Criar no Material Maker mapas próprios de cor e rugosidade para simular tinta descascada e ferrugem em chapas no Blender.",
+      "license": "CC0-1.0",
+      "content": "O Material Maker usa MIT para o código. Texturas externas têm licenças próprias.",
+      "evidence": "https://github.com/stevinz/awesome-game-engine-dev#materials--textures",
+      "url": "https://github.com/stevinz/awesome-game-engine-dev"
+    },
+    {
+      "repo": "tommaso-r/awesome-trees-generation",
+      "kind": "awesome",
+      "topics": [
+        "mata-atlantica",
+        "amazonia",
+        "caatinga"
+      ],
+      "use": "Estudar no EZ-Tree como reduzir a quantidade de folhas e aumentar seu tamanho para preservar a silhueta das copas vistas de longe.",
+      "license": "CC0-1.0",
+      "content": "A demonstração do EZ-Tree usa texturas de casca sob CC0 e de folhas sob MIT.",
+      "evidence": "https://github.com/tommaso-r/awesome-trees-generation#plugins-for-engines-and-dcc-tools",
+      "url": "https://github.com/tommaso-r/awesome-trees-generation"
+    },
+    {
+      "repo": "tordanik/OSM2World",
+      "kind": "tool",
+      "topics": [
+        "portos"
+      ],
+      "use": "Gerar um GLB de referência para comparar no Blender a escala dos galpões e o perfil urbano visto do canal.",
+      "license": "MIT",
+      "content": "Dados do OpenStreetMap sob ODbL 1.0. Verificar modelos e texturas no repositório de estilo.",
+      "evidence": "https://github.com/tordanik/OSM2World",
+      "url": "https://github.com/tordanik/OSM2World"
+    },
+    {
+      "repo": "twinship-eu/twinship-3d-visualizer",
+      "kind": "reference",
+      "topics": [
+        "frota",
+        "propulsao"
+      ],
+      "use": "Estudar a divisão de um navio em nós de cena para controlar motores e hélices de forma independente.",
+      "license": "MIT",
+      "content": "A licença do visualizador não esclarece os direitos do modelo do navio.",
+      "evidence": "https://github.com/twinship-eu/twinship-3d-visualizer/blob/main/public/ship/README.md",
+      "url": "https://github.com/twinship-eu/twinship-3d-visualizer"
+    },
+    {
+      "repo": "ucupumar/ucupaint",
+      "kind": "tool",
+      "topics": [
+        "pele",
+        "maos"
+      ],
+      "use": "Projetar uma tatuagem ao redor do antebraço, pintar a sujeira nas dobras dos dedos em outra camada e gravar o resultado em uma textura.",
+      "license": "GPL-3.0-or-later",
+      "content": "Licença das imagens e modelos de demonstração não confirmada. Criar texturas próprias.",
+      "evidence": "https://github.com/ucupumar/ucupaint#readme",
+      "url": "https://github.com/ucupumar/ucupaint"
+    },
+    {
+      "repo": "wave-harmonic/crest",
+      "kind": "reference",
+      "topics": [
+        "lagos",
+        "rios"
+      ],
+      "use": "Estudar a cena LakesAndRivers para conectar dois lagos por um rio e ajustar a altura e a correnteza da água ao longo de uma curva.",
+      "license": "MIT",
+      "content": "O cenário de exemplo inclui arte sob a licença da Unity Asset Store e dados de terceiros.",
+      "evidence": "https://github.com/wave-harmonic/crest/blob/master/docs/user/water-bodies.rst",
+      "url": "https://github.com/wave-harmonic/crest"
+    },
+    {
+      "repo": "wavespectra/wavespectra",
+      "kind": "tool",
+      "topics": [
+        "ambiente",
+        "oceano"
+      ],
+      "use": "Gerar espectros sintéticos para comparar a direção e o espaçamento das ondas curtas de vento com os da ondulação longa.",
+      "license": "MIT",
+      "content": "A licença cobre o código. Dados externos de boias e modelos têm termos próprios.",
+      "evidence": "https://github.com/wavespectra/wavespectra",
+      "url": "https://github.com/wavespectra/wavespectra"
+    },
+    {
+      "repo": "zsylvester/rivabar",
+      "kind": "tool",
+      "topics": [
+        "rios"
+      ],
+      "use": "Medir larguras e traçar margens e ilhas em imagens Landsat para criar curvas de rios no Blender.",
+      "license": "MIT",
+      "content": "O USGS indica domínio público para seus dados Landsat. Verificar outras imagens separadamente.",
+      "evidence": "https://github.com/zsylvester/rivabar/blob/main/docs/getting-started.md",
+      "url": "https://github.com/zsylvester/rivabar"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hull-frame",
+  "kind": "mesh",
+  "label": "Midship Hull Section",
+  "description": "A curved steel shell with three slotted transverse frames, T-section stringers, a bar keel and a reinforced center girder. Repeat every 2.76 m along the keel.",
+  "tags": [
+    "ship",
+    "hull",
+    "marine",
+    "cutaway",
+    "keel",
+    "steel",
+    "modular"
+  ],
+  "blender": {
+    "path": "packs/hull-frame/library/hull-frame.blend",
+    "object": "Midship Hull Section"
+  },
+  "glb": "packs/hull-frame/exports/hull-frame.glb",
+  "dimensions_m_xyz_blender": [
+    4.5283,
+    2.76,
+    2.1299
+  ],
+  "triangles": 18328,
+  "pivot": "base-center"
+}

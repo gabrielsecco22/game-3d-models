@@ -1,0 +1,25 @@
+{
+  "id": "bridge-binoculars",
+  "kind": "mesh",
+  "label": "Marine Binoculars",
+  "description": "Porro prism binoculars with amber armor, ribbed grips, blue-green optics and a bearing dial.",
+  "tags": [
+    "marine",
+    "binoculars",
+    "bridge",
+    "navigation",
+    "optics"
+  ],
+  "blender": {
+    "path": "packs/bridge-binoculars/library/bridge-binoculars.blend",
+    "object": "Marine Binoculars"
+  },
+  "glb": "packs/bridge-binoculars/exports/bridge-binoculars.glb",
+  "dimensions_m_xyz_blender": [
+    0.2052,
+    0.188,
+    0.07655
+  ],
+  "triangles": 24180,
+  "pivot": "base-center"
+}

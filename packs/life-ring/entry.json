@@ -1,0 +1,25 @@
+{
+  "id": "life-ring",
+  "kind": "mesh",
+  "label": "Deck Life Ring",
+  "description": "Molded orange lifebuoy with four silver reflector wraps, reinforced fairleads and a three-strand grab line.",
+  "tags": [
+    "marine",
+    "lifebuoy",
+    "rescue",
+    "deck equipment",
+    "rope"
+  ],
+  "blender": {
+    "path": "packs/life-ring/library/life-ring.blend",
+    "object": "Deck Life Ring"
+  },
+  "glb": "packs/life-ring/exports/life-ring.glb",
+  "dimensions_m_xyz_blender": [
+    0.91142,
+    0.91142,
+    0.1081
+  ],
+  "triangles": 29408,
+  "pivot": "center"
+}

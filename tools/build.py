@@ -1,4 +1,4 @@
-"""Build the modular industrial kit with Blender 4.5 LTS."""
+"""Build the industrial kit and index all available model packs."""
 import json
 from pathlib import Path
 
@@ -144,6 +144,19 @@ def main():
 
     bpy.context.preferences.filepaths.save_version = 0
     bpy.ops.wm.save_as_mainfile(filepath=str(LIBRARY))
+    entries = [entry for _, entry in assets]
+    asset_ids = {entry["id"] for entry in entries}
+    for metadata in sorted((ROOT / "packs").glob("*/entry.json")):
+        entry = json.loads(metadata.read_text(encoding="utf-8"))
+        if entry["id"] in asset_ids or entry["id"] != metadata.parent.name:
+            raise ValueError(f"Conflicting model ID in {metadata}")
+        asset_ids.add(entry["id"])
+        entry["preview"] = (metadata.parent / "preview.png").relative_to(ROOT).as_posix()
+        for path in (entry["blender"]["path"], entry["glb"], entry["preview"]):
+            if not (ROOT / path).is_file():
+                raise FileNotFoundError(f"Missing {path} from {metadata}")
+        entries.append(entry)
+
     manifest = {
         "schema_version": 1,
         "library": "game-3d-models",
@@ -151,7 +164,7 @@ def main():
         "authoring": {"application": "Blender", "version": "4.5 LTS"},
         "units": "meters",
         "axes": {"blender_up": "+Z", "gltf_up": "+Y"},
-        "assets": [entry for _, entry in assets],
+        "assets": entries,
     }
     (ROOT / "catalog.json").write_text(json.dumps(manifest, indent=2) + "\n")
 

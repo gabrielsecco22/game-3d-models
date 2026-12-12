@@ -1,0 +1,26 @@
+{
+  "id": "sailor-hand",
+  "kind": "mesh",
+  "label": "Sailor's Right Hand",
+  "description": "Relaxed right hand with worn nails, a wave tattoo and a navy work shirt cuff. Static mesh with its pivot at the sleeve opening.",
+  "tags": [
+    "crew",
+    "sailor",
+    "hand",
+    "right hand",
+    "tattoo",
+    "workwear"
+  ],
+  "blender": {
+    "path": "packs/sailor-hand/library/sailor-hand.blend",
+    "object": "Sailor's Right Hand"
+  },
+  "glb": "packs/sailor-hand/exports/sailor-hand.glb",
+  "dimensions_m_xyz_blender": [
+    0.13969,
+    0.25124,
+    0.07517
+  ],
+  "triangles": 28128,
+  "pivot": "sleeve-center"
+}

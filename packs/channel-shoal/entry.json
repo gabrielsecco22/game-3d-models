@@ -1,0 +1,26 @@
+{
+  "id": "channel-shoal",
+  "kind": "mesh",
+  "label": "Channel Bend and Submerged Shoals",
+  "description": "Synthetic 160 \u00d7 120 m channel bed with a curved thalweg, submerged sandbanks and sediment waves. Synthetic depth colors run from sandy gold in the shallows to indigo in deep water, with 1 m contours. For illustration only.",
+  "tags": [
+    "bathymetry",
+    "hydrography",
+    "channel",
+    "sandbank",
+    "underwater",
+    "synthetic"
+  ],
+  "blender": {
+    "path": "packs/channel-shoal/library/channel-shoal.blend",
+    "object": "Channel Bend and Submerged Shoals"
+  },
+  "glb": "packs/channel-shoal/exports/channel-shoal.glb",
+  "dimensions_m_xyz_blender": [
+    160.0,
+    120.0,
+    14.7779
+  ],
+  "triangles": 27744,
+  "pivot": "waterline-center"
+}

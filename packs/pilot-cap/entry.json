@@ -1,0 +1,25 @@
+{
+  "id": "pilot-cap",
+  "kind": "mesh",
+  "label": "Harbor Pilot Cap",
+  "description": "Six-panel navy twill cap with a curved piped visor, stitched seams and a sliding brass clasp.",
+  "tags": [
+    "maritime",
+    "pilot",
+    "headwear",
+    "cap",
+    "uniform"
+  ],
+  "blender": {
+    "path": "packs/pilot-cap/library/pilot-cap.blend",
+    "object": "Harbor Pilot Cap"
+  },
+  "glb": "packs/pilot-cap/exports/pilot-cap.glb",
+  "dimensions_m_xyz_blender": [
+    0.1773,
+    0.2826,
+    0.1229
+  ],
+  "triangles": 23108,
+  "pivot": "headband-center"
+}

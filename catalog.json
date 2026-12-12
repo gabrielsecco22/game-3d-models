@@ -107,6 +107,940 @@
       ],
       "triangles": 864,
       "pivot": "base-center"
+    },
+    {
+      "id": "atlantic-bromeliad",
+      "kind": "mesh",
+      "label": "Atlantic Bromeliad",
+      "description": "A flowering Aechmea fasciata with arching silver-banded leaves, rose bracts and blue-violet flowers from Brazil's Atlantic Forest.",
+      "tags": [
+        "brazil",
+        "mata-atlantica",
+        "bromeliad",
+        "Aechmea fasciata",
+        "epiphyte",
+        "vegetation"
+      ],
+      "blender": {
+        "path": "packs/atlantic-bromeliad/library/atlantic-bromeliad.blend",
+        "object": "Atlantic Bromeliad"
+      },
+      "glb": "packs/atlantic-bromeliad/exports/atlantic-bromeliad.glb",
+      "dimensions_m_xyz_blender": [
+        0.6867,
+        0.7432,
+        0.5903
+      ],
+      "triangles": 20092,
+      "pivot": "base-center",
+      "preview": "packs/atlantic-bromeliad/preview.png"
+    },
+    {
+      "id": "barnacle-cluster",
+      "kind": "mesh",
+      "label": "Barnacle Cluster",
+      "description": "Thirteen acorn barnacles with ridged shell plates, recessed valves and two empty shells for marine hulls, rocks and pilings.",
+      "tags": [
+        "barnacles",
+        "marine",
+        "biofouling",
+        "hull",
+        "shells"
+      ],
+      "blender": {
+        "path": "packs/barnacle-cluster/library/barnacle-cluster.blend",
+        "object": "Barnacle Cluster"
+      },
+      "glb": "packs/barnacle-cluster/exports/barnacle-cluster.glb",
+      "dimensions_m_xyz_blender": [
+        0.060682,
+        0.039684,
+        0.016823
+      ],
+      "triangles": 27360,
+      "pivot": "base-center",
+      "preview": "packs/barnacle-cluster/preview.png"
+    },
+    {
+      "id": "bridge-binoculars",
+      "kind": "mesh",
+      "label": "Marine Binoculars",
+      "description": "Porro prism binoculars with amber armor, ribbed grips, blue-green optics and a bearing dial.",
+      "tags": [
+        "marine",
+        "binoculars",
+        "bridge",
+        "navigation",
+        "optics"
+      ],
+      "blender": {
+        "path": "packs/bridge-binoculars/library/bridge-binoculars.blend",
+        "object": "Marine Binoculars"
+      },
+      "glb": "packs/bridge-binoculars/exports/bridge-binoculars.glb",
+      "dimensions_m_xyz_blender": [
+        0.2052,
+        0.188,
+        0.07655
+      ],
+      "triangles": 24180,
+      "pivot": "base-center",
+      "preview": "packs/bridge-binoculars/preview.png"
+    },
+    {
+      "id": "channel-buoy",
+      "kind": "mesh",
+      "label": "Red Channel Buoy",
+      "description": "Red channel marker with a conical topmark, a ribbed lantern, four solar panels and a service ladder on a tapered steel tower.",
+      "tags": [
+        "buoy",
+        "channel",
+        "maritime",
+        "navigation",
+        "lantern",
+        "harbor"
+      ],
+      "blender": {
+        "path": "packs/channel-buoy/library/channel-buoy.blend",
+        "object": "Red Channel Buoy"
+      },
+      "glb": "packs/channel-buoy/exports/channel-buoy.glb",
+      "dimensions_m_xyz_blender": [
+        2.41,
+        2.41,
+        5.124
+      ],
+      "triangles": 17504,
+      "pivot": "waterline-center",
+      "preview": "packs/channel-buoy/preview.png"
+    },
+    {
+      "id": "channel-shoal",
+      "kind": "mesh",
+      "label": "Channel Bend and Submerged Shoals",
+      "description": "Synthetic 160 \u00d7 120 m channel bed with a curved thalweg, submerged sandbanks and sediment waves. Synthetic depth colors run from sandy gold in the shallows to indigo in deep water, with 1 m contours. For illustration only.",
+      "tags": [
+        "bathymetry",
+        "hydrography",
+        "channel",
+        "sandbank",
+        "underwater",
+        "synthetic"
+      ],
+      "blender": {
+        "path": "packs/channel-shoal/library/channel-shoal.blend",
+        "object": "Channel Bend and Submerged Shoals"
+      },
+      "glb": "packs/channel-shoal/exports/channel-shoal.glb",
+      "dimensions_m_xyz_blender": [
+        160.0,
+        120.0,
+        14.7779
+      ],
+      "triangles": 27744,
+      "pivot": "waterline-center",
+      "preview": "packs/channel-shoal/preview.png"
+    },
+    {
+      "id": "crew-lifevest",
+      "kind": "mesh",
+      "label": "Crew Life Vest",
+      "description": "Orange foam work vest with bound armholes, reflective shoulder patches, twin webbing belts and a utility pocket.",
+      "tags": [
+        "crew",
+        "life jacket",
+        "marine",
+        "workwear",
+        "flotation"
+      ],
+      "blender": {
+        "path": "packs/crew-lifevest/library/crew-lifevest.blend",
+        "object": "Crew Life Vest"
+      },
+      "glb": "packs/crew-lifevest/exports/crew-lifevest.glb",
+      "dimensions_m_xyz_blender": [
+        0.45574,
+        0.39003,
+        0.50027
+      ],
+      "triangles": 28560,
+      "pivot": "base-center",
+      "preview": "packs/crew-lifevest/preview.png"
+    },
+    {
+      "id": "crew-mannequin",
+      "kind": "mesh",
+      "label": "Crew Mannequin",
+      "description": "Adult A-pose mannequin in a navy deck coverall with a safety-orange yoke, reflective trim, cargo pockets and lace-up work boots.",
+      "tags": [
+        "crew",
+        "mannequin",
+        "maritime",
+        "coverall",
+        "A-pose",
+        "workwear"
+      ],
+      "blender": {
+        "path": "packs/crew-mannequin/library/crew-mannequin.blend",
+        "object": "Crew Mannequin"
+      },
+      "glb": "packs/crew-mannequin/exports/crew-mannequin.glb",
+      "dimensions_m_xyz_blender": [
+        1.20305,
+        0.34067,
+        1.78
+      ],
+      "triangles": 22570,
+      "pivot": "base-center",
+      "preview": "packs/crew-mannequin/preview.png"
+    },
+    {
+      "id": "deck-capstan",
+      "kind": "mesh",
+      "label": "Deck Capstan",
+      "description": "Vertical mooring capstan with a rope-polished steel drum, amber rims, an oil sight glass and a ribbed gearbox housing.",
+      "tags": [
+        "marine",
+        "mooring",
+        "capstan",
+        "deck hardware",
+        "machinery"
+      ],
+      "blender": {
+        "path": "packs/deck-capstan/library/deck-capstan.blend",
+        "object": "Deck Capstan"
+      },
+      "glb": "packs/deck-capstan/exports/deck-capstan.glb",
+      "dimensions_m_xyz_blender": [
+        0.99,
+        0.99,
+        0.889
+      ],
+      "triangles": 24672,
+      "pivot": "base-center",
+      "preview": "packs/deck-capstan/preview.png"
+    },
+    {
+      "id": "deck-helmet",
+      "kind": "mesh",
+      "label": "Deck Crew Hard Hat",
+      "description": "Safety-yellow hard hat with a molded peak, reflective strips, crossed suspension straps and a rear adjustment wheel.",
+      "tags": [
+        "marine",
+        "workwear",
+        "crew",
+        "helmet",
+        "industrial",
+        "headgear"
+      ],
+      "blender": {
+        "path": "packs/deck-helmet/library/deck-helmet.blend",
+        "object": "Deck Crew Hard Hat"
+      },
+      "glb": "packs/deck-helmet/exports/deck-helmet.glb",
+      "dimensions_m_xyz_blender": [
+        0.22836,
+        0.30236,
+        0.17111
+      ],
+      "triangles": 22460,
+      "pivot": "base-center",
+      "preview": "packs/deck-helmet/preview.png"
+    },
+    {
+      "id": "deckhand-bust",
+      "kind": "mesh",
+      "label": "Deckhand Bust",
+      "description": "Stylized deckhand portrait with swept hair, a high bun, gold ear studs and a navy watch jacket with a compass badge.",
+      "tags": [
+        "crew",
+        "deckhand",
+        "bust",
+        "character",
+        "hair",
+        "face",
+        "maritime"
+      ],
+      "blender": {
+        "path": "packs/deckhand-bust/library/deckhand-bust.blend",
+        "object": "Deckhand Bust"
+      },
+      "glb": "packs/deckhand-bust/exports/deckhand-bust.glb",
+      "dimensions_m_xyz_blender": [
+        0.404,
+        0.2499,
+        0.4378
+      ],
+      "triangles": 28804,
+      "pivot": "base-center",
+      "preview": "packs/deckhand-bust/preview.png"
+    },
+    {
+      "id": "dock-ladder",
+      "kind": "mesh",
+      "label": "Fixed Dock Ladder",
+      "description": "Eight ribbed steps on yellow return rails with galvanized deck sockets and six wall brackets. Place the origin on the quay edge with water toward -Y.",
+      "tags": [
+        "marine",
+        "quay",
+        "ladder",
+        "dock",
+        "access",
+        "industrial"
+      ],
+      "blender": {
+        "path": "packs/dock-ladder/library/dock-ladder.blend",
+        "object": "Fixed Dock Ladder"
+      },
+      "glb": "packs/dock-ladder/exports/dock-ladder.glb",
+      "dimensions_m_xyz_blender": [
+        0.692,
+        0.672,
+        3.217
+      ],
+      "triangles": 18400,
+      "pivot": "quay-edge-center",
+      "preview": "packs/dock-ladder/preview.png"
+    },
+    {
+      "id": "engine-telegraph",
+      "kind": "mesh",
+      "label": "Twin Engine Telegraph",
+      "description": "Bridge engine control with two ribbed grips, color-coded collars and graduated enamel quadrants.",
+      "tags": [
+        "nautical",
+        "ferry",
+        "bridge",
+        "throttle",
+        "engine control"
+      ],
+      "blender": {
+        "path": "packs/engine-telegraph/library/engine-telegraph.blend",
+        "object": "Twin Engine Telegraph"
+      },
+      "glb": "packs/engine-telegraph/exports/engine-telegraph.glb",
+      "dimensions_m_xyz_blender": [
+        0.228,
+        0.202,
+        0.22759
+      ],
+      "triangles": 20884,
+      "pivot": "base-center",
+      "preview": "packs/engine-telegraph/preview.png"
+    },
+    {
+      "id": "ferry-berth-pad",
+      "kind": "mesh",
+      "label": "Ferry Berth Pad",
+      "description": "Horizontal pontoon fender with six black wear plates, recessed bolts, twin rubber mounts and a yellow frame. The contact surface faces -X in Blender.",
+      "tags": [
+        "marine",
+        "fender",
+        "ferry",
+        "berthing",
+        "pontoon",
+        "rubber"
+      ],
+      "blender": {
+        "path": "packs/ferry-berth-pad/library/ferry-berth-pad.blend",
+        "object": "Ferry Berth Pad"
+      },
+      "glb": "packs/ferry-berth-pad/exports/ferry-berth-pad.glb",
+      "dimensions_m_xyz_blender": [
+        0.65,
+        2.5,
+        1.45
+      ],
+      "triangles": 17436,
+      "pivot": "wall-center",
+      "preview": "packs/ferry-berth-pad/preview.png"
+    },
+    {
+      "id": "hull-frame",
+      "kind": "mesh",
+      "label": "Midship Hull Section",
+      "description": "A curved steel shell with three slotted transverse frames, T-section stringers, a bar keel and a reinforced center girder. Repeat every 2.76 m along the keel.",
+      "tags": [
+        "ship",
+        "hull",
+        "marine",
+        "cutaway",
+        "keel",
+        "steel",
+        "modular"
+      ],
+      "blender": {
+        "path": "packs/hull-frame/library/hull-frame.blend",
+        "object": "Midship Hull Section"
+      },
+      "glb": "packs/hull-frame/exports/hull-frame.glb",
+      "dimensions_m_xyz_blender": [
+        4.5283,
+        2.76,
+        2.1299
+      ],
+      "triangles": 18328,
+      "pivot": "base-center",
+      "preview": "packs/hull-frame/preview.png"
+    },
+    {
+      "id": "jade-earring",
+      "kind": "mesh",
+      "label": "Jade Drop Earring",
+      "description": "Gold hinged hoop with a faceted green stone in a pear-shaped bezel. Static mesh.",
+      "tags": [
+        "human",
+        "earring",
+        "jewelry",
+        "accessory",
+        "gold",
+        "jade"
+      ],
+      "blender": {
+        "path": "packs/jade-earring/library/jade-earring.blend",
+        "object": "Jade Drop Earring"
+      },
+      "glb": "packs/jade-earring/exports/jade-earring.glb",
+      "dimensions_m_xyz_blender": [
+        0.0100183,
+        0.0120508,
+        0.0284157
+      ],
+      "triangles": 4660,
+      "pivot": "earlobe piercing, center of the upper wire",
+      "preview": "packs/jade-earring/preview.png"
+    },
+    {
+      "id": "lake-cattail",
+      "kind": "mesh",
+      "label": "Lake Cattail",
+      "description": "Clump of broad-leaved cattails with folded blades, pale sheaths, pollen spikes and a ripe head opening to release its seeds.",
+      "tags": [
+        "lake",
+        "wetland",
+        "cattail",
+        "Typha",
+        "vegetation",
+        "freshwater"
+      ],
+      "blender": {
+        "path": "packs/lake-cattail/library/lake-cattail.blend",
+        "object": "Lake Cattail"
+      },
+      "glb": "packs/lake-cattail/exports/lake-cattail.glb",
+      "dimensions_m_xyz_blender": [
+        1.4979,
+        1.1814,
+        1.9647
+      ],
+      "triangles": 24928,
+      "pivot": "base-center",
+      "preview": "packs/lake-cattail/preview.png"
+    },
+    {
+      "id": "life-ring",
+      "kind": "mesh",
+      "label": "Deck Life Ring",
+      "description": "Molded orange lifebuoy with four silver reflector wraps, reinforced fairleads and a three-strand grab line.",
+      "tags": [
+        "marine",
+        "lifebuoy",
+        "rescue",
+        "deck equipment",
+        "rope"
+      ],
+      "blender": {
+        "path": "packs/life-ring/library/life-ring.blend",
+        "object": "Deck Life Ring"
+      },
+      "glb": "packs/life-ring/exports/life-ring.glb",
+      "dimensions_m_xyz_blender": [
+        0.91142,
+        0.91142,
+        0.1081
+      ],
+      "triangles": 29408,
+      "pivot": "center",
+      "preview": "packs/life-ring/preview.png"
+    },
+    {
+      "id": "mandacaru",
+      "kind": "mesh",
+      "label": "Mandacaru",
+      "description": "Young Cereus jamacaru with six-ribbed stems, spine clusters and red fruit.",
+      "tags": [
+        "caatinga",
+        "brazil",
+        "cactus",
+        "vegetation",
+        "Cereus jamacaru"
+      ],
+      "blender": {
+        "path": "packs/mandacaru/library/mandacaru.blend",
+        "object": "Mandacaru"
+      },
+      "glb": "packs/mandacaru/exports/mandacaru.glb",
+      "dimensions_m_xyz_blender": [
+        2.127,
+        0.7257,
+        2.9939
+      ],
+      "triangles": 56998,
+      "pivot": "base-center",
+      "preview": "packs/mandacaru/preview.png"
+    },
+    {
+      "id": "marine-compass",
+      "kind": "mesh",
+      "label": "Marine Magnetic Compass",
+      "description": "Deck-mounted compass with a glazed dome, brass bezel, twin adjustment caps and a 16-point rose with one-degree graduations.",
+      "tags": [
+        "marine",
+        "bridge",
+        "compass",
+        "navigation",
+        "instrument"
+      ],
+      "blender": {
+        "path": "packs/marine-compass/library/marine-compass.blend",
+        "object": "Marine Magnetic Compass"
+      },
+      "glb": "packs/marine-compass/exports/marine-compass.glb",
+      "dimensions_m_xyz_blender": [
+        0.24,
+        0.24,
+        0.141
+      ],
+      "triangles": 23324,
+      "pivot": "base-center",
+      "preview": "packs/marine-compass/preview.png"
+    },
+    {
+      "id": "marine-diesel",
+      "kind": "mesh",
+      "label": "Four-Cylinder Marine Diesel",
+      "description": "Compact inboard engine with a heat exchanger, belt drive, four injector lines and a 44.2 mm shaft socket facing +Y, 145 mm above the mounts.",
+      "tags": [
+        "marine",
+        "engine",
+        "inboard",
+        "diesel",
+        "propulsion",
+        "machinery"
+      ],
+      "blender": {
+        "path": "packs/marine-diesel/library/marine-diesel.blend",
+        "object": "Four-Cylinder Marine Diesel"
+      },
+      "glb": "packs/marine-diesel/exports/marine-diesel.glb",
+      "dimensions_m_xyz_blender": [
+        0.554,
+        0.8588,
+        0.6005
+      ],
+      "triangles": 25240,
+      "pivot": "base-center",
+      "preview": "packs/marine-diesel/preview.png"
+    },
+    {
+      "id": "marine-propeller",
+      "kind": "mesh",
+      "label": "Three-Blade Bronze Marine Propeller",
+      "description": "Three swept bronze blades on a machined hub with a 44.2 mm bore. The 0.55 m diameter propeller spins about local +Y in Blender and -Z in glTF.",
+      "tags": [
+        "marine",
+        "propeller",
+        "boat",
+        "bronze",
+        "three-blade",
+        "propulsion"
+      ],
+      "blender": {
+        "path": "packs/marine-propeller/library/marine-propeller.blend",
+        "object": "Three-Blade Bronze Marine Propeller"
+      },
+      "glb": "packs/marine-propeller/exports/marine-propeller.glb",
+      "dimensions_m_xyz_blender": [
+        0.493511,
+        0.146,
+        0.455925
+      ],
+      "triangles": 23094,
+      "pivot": "shaft-center",
+      "preview": "packs/marine-propeller/preview.png"
+    },
+    {
+      "id": "mooring-bitts",
+      "kind": "mesh",
+      "label": "Double Mooring Bitts",
+      "description": "Twin deck bitts with flared safety-yellow caps, worn marine enamel and ten mounting bolts.",
+      "tags": [
+        "marine",
+        "mooring",
+        "deck hardware",
+        "industrial"
+      ],
+      "blender": {
+        "path": "packs/mooring-bitts/library/mooring-bitts.blend",
+        "object": "Double Mooring Bitts"
+      },
+      "glb": "packs/mooring-bitts/exports/mooring-bitts.glb",
+      "dimensions_m_xyz_blender": [
+        1.16,
+        0.5,
+        0.51
+      ],
+      "triangles": 8568,
+      "pivot": "base-center",
+      "preview": "packs/mooring-bitts/preview.png"
+    },
+    {
+      "id": "pampa-tussock",
+      "kind": "mesh",
+      "label": "Pampas Grass Tussock",
+      "description": "A tuft of Cortaderia selloana with arching blue-green blades, a straw skirt and wind-swept ivory plumes.",
+      "tags": [
+        "pampa",
+        "brazil",
+        "grass",
+        "vegetation",
+        "Cortaderia selloana"
+      ],
+      "blender": {
+        "path": "packs/pampa-tussock/library/pampa-tussock.blend",
+        "object": "Pampas Grass Tussock"
+      },
+      "glb": "packs/pampa-tussock/exports/pampa-tussock.glb",
+      "dimensions_m_xyz_blender": [
+        2.8455,
+        2.8914,
+        2.6531
+      ],
+      "triangles": 20190,
+      "pivot": "base-center",
+      "preview": "packs/pampa-tussock/preview.png"
+    },
+    {
+      "id": "pantanal-hyacinth",
+      "kind": "mesh",
+      "label": "Pantanal Water Hyacinth",
+      "description": "Floating Pontederia crassipes with swollen leaf stalks, lilac flowers and submerged roots. Place the origin on the water surface.",
+      "tags": [
+        "pantanal",
+        "brazil",
+        "wetland",
+        "vegetation",
+        "flower",
+        "aguap\u00e9",
+        "water hyacinth",
+        "Pontederia crassipes"
+      ],
+      "blender": {
+        "path": "packs/pantanal-hyacinth/library/pantanal-hyacinth.blend",
+        "object": "Pantanal Water Hyacinth"
+      },
+      "glb": "packs/pantanal-hyacinth/exports/pantanal-hyacinth.glb",
+      "dimensions_m_xyz_blender": [
+        0.2682,
+        0.2589,
+        0.3529
+      ],
+      "triangles": 14086,
+      "pivot": "waterline-center",
+      "preview": "packs/pantanal-hyacinth/preview.png"
+    },
+    {
+      "id": "pilot-cap",
+      "kind": "mesh",
+      "label": "Harbor Pilot Cap",
+      "description": "Six-panel navy twill cap with a curved piped visor, stitched seams and a sliding brass clasp.",
+      "tags": [
+        "maritime",
+        "pilot",
+        "headwear",
+        "cap",
+        "uniform"
+      ],
+      "blender": {
+        "path": "packs/pilot-cap/library/pilot-cap.blend",
+        "object": "Harbor Pilot Cap"
+      },
+      "glb": "packs/pilot-cap/exports/pilot-cap.glb",
+      "dimensions_m_xyz_blender": [
+        0.1773,
+        0.2826,
+        0.1229
+      ],
+      "triangles": 23108,
+      "pivot": "headband-center",
+      "preview": "packs/pilot-cap/preview.png"
+    },
+    {
+      "id": "pilot-ladder",
+      "kind": "mesh",
+      "label": "Pilot Ladder",
+      "description": "Suspended nine-step pilot ladder with paired manila ropes, steel thimbles, seized chocks, a hardwood spreader and four ribbed rubber steps.",
+      "tags": [
+        "marine",
+        "pilot transfer",
+        "boarding",
+        "rope",
+        "ladder"
+      ],
+      "blender": {
+        "path": "packs/pilot-ladder/library/pilot-ladder.blend",
+        "object": "Pilot Ladder"
+      },
+      "glb": "packs/pilot-ladder/exports/pilot-ladder.glb",
+      "dimensions_m_xyz_blender": [
+        1.8,
+        0.126,
+        3.2001
+      ],
+      "triangles": 29568,
+      "pivot": "suspension-center",
+      "preview": "packs/pilot-ladder/preview.png"
+    },
+    {
+      "id": "quay-fender",
+      "kind": "mesh",
+      "label": "Twin Cone Quay Fender",
+      "description": "Ferry berth fender with two rubber cones, six yellow wear pads, recessed bolts and paired support chains. Contact face points toward -Y in Blender.",
+      "tags": [
+        "marine",
+        "berthing",
+        "ferry",
+        "quay",
+        "fender",
+        "rubber"
+      ],
+      "blender": {
+        "path": "packs/quay-fender/library/quay-fender.blend",
+        "object": "Twin Cone Quay Fender"
+      },
+      "glb": "packs/quay-fender/exports/quay-fender.glb",
+      "dimensions_m_xyz_blender": [
+        1.376,
+        1.044,
+        2.69
+      ],
+      "triangles": 20404,
+      "pivot": "wall-center",
+      "preview": "packs/quay-fender/preview.png"
+    },
+    {
+      "id": "red-mangrove",
+      "kind": "mesh",
+      "label": "Red Mangrove",
+      "description": "Young Rhizophora mangle with branching stilt roots, paired leaves and hanging propagules.",
+      "tags": [
+        "mangrove",
+        "coast",
+        "estuary",
+        "brazil",
+        "vegetation",
+        "Rhizophora mangle"
+      ],
+      "blender": {
+        "path": "packs/red-mangrove/library/red-mangrove.blend",
+        "object": "Red Mangrove"
+      },
+      "glb": "packs/red-mangrove/exports/red-mangrove.glb",
+      "dimensions_m_xyz_blender": [
+        3.3965,
+        2.3527,
+        3.3755
+      ],
+      "triangles": 27828,
+      "pivot": "base-center",
+      "preview": "packs/red-mangrove/preview.png"
+    },
+    {
+      "id": "river-driftwood",
+      "kind": "mesh",
+      "label": "River Driftwood",
+      "description": "A twisted fallen trunk with a hollow root flare, water-worn bark, exposed grain and splintered limbs.",
+      "tags": [
+        "river",
+        "driftwood",
+        "tree",
+        "riverbank",
+        "roots",
+        "wood"
+      ],
+      "blender": {
+        "path": "packs/river-driftwood/library/river-driftwood.blend",
+        "object": "River Driftwood"
+      },
+      "glb": "packs/river-driftwood/exports/river-driftwood.glb",
+      "dimensions_m_xyz_blender": [
+        5.1756,
+        1.997,
+        1.5346
+      ],
+      "triangles": 25908,
+      "pivot": "base-center",
+      "preview": "packs/river-driftwood/preview.png"
+    },
+    {
+      "id": "sailor-hand",
+      "kind": "mesh",
+      "label": "Sailor's Right Hand",
+      "description": "Relaxed right hand with worn nails, a wave tattoo and a navy work shirt cuff. Static mesh with its pivot at the sleeve opening.",
+      "tags": [
+        "crew",
+        "sailor",
+        "hand",
+        "right hand",
+        "tattoo",
+        "workwear"
+      ],
+      "blender": {
+        "path": "packs/sailor-hand/library/sailor-hand.blend",
+        "object": "Sailor's Right Hand"
+      },
+      "glb": "packs/sailor-hand/exports/sailor-hand.glb",
+      "dimensions_m_xyz_blender": [
+        0.13969,
+        0.25124,
+        0.07517
+      ],
+      "triangles": 28128,
+      "pivot": "sleeve-center",
+      "preview": "packs/sailor-hand/preview.png"
+    },
+    {
+      "id": "sea-fan",
+      "kind": "mesh",
+      "label": "Purple Sea Fan",
+      "description": "Gorgonian with a flared holdfast, bowed violet branches and a network of fused, rose-tipped branchlets.",
+      "tags": [
+        "marine",
+        "coral",
+        "sea fan",
+        "gorgonian",
+        "reef",
+        "underwater"
+      ],
+      "blender": {
+        "path": "packs/sea-fan/library/sea-fan.blend",
+        "object": "Purple Sea Fan"
+      },
+      "glb": "packs/sea-fan/exports/sea-fan.glb",
+      "dimensions_m_xyz_blender": [
+        0.54454,
+        0.07495,
+        0.45938
+      ],
+      "triangles": 28714,
+      "pivot": "base-center",
+      "preview": "packs/sea-fan/preview.png"
+    },
+    {
+      "id": "shaft-coupling",
+      "kind": "mesh",
+      "label": "Marine Shaft Coupling",
+      "description": "Paired enamelled flanges with eight through-bolts, eight open holes and a keyed 44.2 mm through-bore for a nominal 44 mm shaft along Blender Y.",
+      "tags": [
+        "marine",
+        "propulsion",
+        "shaft",
+        "coupling",
+        "flange"
+      ],
+      "blender": {
+        "path": "packs/shaft-coupling/library/shaft-coupling.blend",
+        "object": "Marine Shaft Coupling"
+      },
+      "glb": "packs/shaft-coupling/exports/shaft-coupling.glb",
+      "dimensions_m_xyz_blender": [
+        0.175,
+        0.124,
+        0.175
+      ],
+      "triangles": 26592,
+      "pivot": "shaft-center",
+      "preview": "packs/shaft-coupling/preview.png"
+    },
+    {
+      "id": "ship-wheel",
+      "kind": "mesh",
+      "label": "Ship Wheel",
+      "description": "Five slotted stainless spokes, a molded grip with a center index, a spinner knob and a compass rose inlay. Steers around Blender Y or glTF Z.",
+      "tags": [
+        "marine",
+        "bridge",
+        "helm",
+        "steering wheel",
+        "spinner knob"
+      ],
+      "blender": {
+        "path": "packs/ship-wheel/library/ship-wheel.blend",
+        "object": "Ship Wheel"
+      },
+      "glb": "packs/ship-wheel/exports/ship-wheel.glb",
+      "dimensions_m_xyz_blender": [
+        0.42,
+        0.15737,
+        0.42
+      ],
+      "triangles": 23712,
+      "pivot": "shaft-center",
+      "preview": "packs/ship-wheel/preview.png"
+    },
+    {
+      "id": "victoria-lily",
+      "kind": "mesh",
+      "label": "Amazon Water Lily Leaf",
+      "description": "A floating Victoria amazonica leaf with a fluted red rim, two drainage notches and branching ribs on the underside. Place the origin on the water surface.",
+      "tags": [
+        "amazon",
+        "brazil",
+        "freshwater",
+        "aquatic vegetation",
+        "vit\u00f3ria-r\u00e9gia",
+        "Victoria amazonica"
+      ],
+      "blender": {
+        "path": "packs/victoria-lily/library/victoria-lily.blend",
+        "object": "Amazon Water Lily Leaf"
+      },
+      "glb": "packs/victoria-lily/exports/victoria-lily.glb",
+      "dimensions_m_xyz_blender": [
+        2.0279,
+        1.964,
+        0.2007
+      ],
+      "triangles": 26432,
+      "pivot": "waterline-center",
+      "preview": "packs/victoria-lily/preview.png"
+    },
+    {
+      "id": "work-glove",
+      "kind": "mesh",
+      "label": "Deck Work Glove",
+      "description": "Right-hand deck glove with worn split leather, a knuckle strip, striped cotton drill and a flared bound cuff.",
+      "tags": [
+        "glove",
+        "deck",
+        "marine",
+        "workwear",
+        "leather",
+        "hand"
+      ],
+      "blender": {
+        "path": "packs/work-glove/library/work-glove.blend",
+        "object": "Deck Work Glove"
+      },
+      "glb": "packs/work-glove/exports/work-glove.glb",
+      "dimensions_m_xyz_blender": [
+        0.16696,
+        0.26697,
+        0.05094
+      ],
+      "triangles": 23456,
+      "pivot": "base-center",
+      "preview": "packs/work-glove/preview.png"
     }
   ]
 }

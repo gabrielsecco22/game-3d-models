@@ -1,0 +1,26 @@
+{
+  "id": "atlantic-bromeliad",
+  "kind": "mesh",
+  "label": "Atlantic Bromeliad",
+  "description": "A flowering Aechmea fasciata with arching silver-banded leaves, rose bracts and blue-violet flowers from Brazil's Atlantic Forest.",
+  "tags": [
+    "brazil",
+    "mata-atlantica",
+    "bromeliad",
+    "Aechmea fasciata",
+    "epiphyte",
+    "vegetation"
+  ],
+  "blender": {
+    "path": "packs/atlantic-bromeliad/library/atlantic-bromeliad.blend",
+    "object": "Atlantic Bromeliad"
+  },
+  "glb": "packs/atlantic-bromeliad/exports/atlantic-bromeliad.glb",
+  "dimensions_m_xyz_blender": [
+    0.6867,
+    0.7432,
+    0.5903
+  ],
+  "triangles": 20092,
+  "pivot": "base-center"
+}

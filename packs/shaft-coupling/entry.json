@@ -1,0 +1,25 @@
+{
+  "id": "shaft-coupling",
+  "kind": "mesh",
+  "label": "Marine Shaft Coupling",
+  "description": "Paired enamelled flanges with eight through-bolts, eight open holes and a keyed 44.2 mm through-bore for a nominal 44 mm shaft along Blender Y.",
+  "tags": [
+    "marine",
+    "propulsion",
+    "shaft",
+    "coupling",
+    "flange"
+  ],
+  "blender": {
+    "path": "packs/shaft-coupling/library/shaft-coupling.blend",
+    "object": "Marine Shaft Coupling"
+  },
+  "glb": "packs/shaft-coupling/exports/shaft-coupling.glb",
+  "dimensions_m_xyz_blender": [
+    0.175,
+    0.124,
+    0.175
+  ],
+  "triangles": 26592,
+  "pivot": "shaft-center"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "channel-buoy",
+  "kind": "mesh",
+  "label": "Red Channel Buoy",
+  "description": "Red channel marker with a conical topmark, a ribbed lantern, four solar panels and a service ladder on a tapered steel tower.",
+  "tags": [
+    "buoy",
+    "channel",
+    "maritime",
+    "navigation",
+    "lantern",
+    "harbor"
+  ],
+  "blender": {
+    "path": "packs/channel-buoy/library/channel-buoy.blend",
+    "object": "Red Channel Buoy"
+  },
+  "glb": "packs/channel-buoy/exports/channel-buoy.glb",
+  "dimensions_m_xyz_blender": [
+    2.41,
+    2.41,
+    5.124
+  ],
+  "triangles": 17504,
+  "pivot": "waterline-center"
+}

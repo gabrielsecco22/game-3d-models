@@ -1,0 +1,26 @@
+{
+  "id": "deck-helmet",
+  "kind": "mesh",
+  "label": "Deck Crew Hard Hat",
+  "description": "Safety-yellow hard hat with a molded peak, reflective strips, crossed suspension straps and a rear adjustment wheel.",
+  "tags": [
+    "marine",
+    "workwear",
+    "crew",
+    "helmet",
+    "industrial",
+    "headgear"
+  ],
+  "blender": {
+    "path": "packs/deck-helmet/library/deck-helmet.blend",
+    "object": "Deck Crew Hard Hat"
+  },
+  "glb": "packs/deck-helmet/exports/deck-helmet.glb",
+  "dimensions_m_xyz_blender": [
+    0.22836,
+    0.30236,
+    0.17111
+  ],
+  "triangles": 22460,
+  "pivot": "base-center"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ferry-berth-pad",
+  "kind": "mesh",
+  "label": "Ferry Berth Pad",
+  "description": "Horizontal pontoon fender with six black wear plates, recessed bolts, twin rubber mounts and a yellow frame. The contact surface faces -X in Blender.",
+  "tags": [
+    "marine",
+    "fender",
+    "ferry",
+    "berthing",
+    "pontoon",
+    "rubber"
+  ],
+  "blender": {
+    "path": "packs/ferry-berth-pad/library/ferry-berth-pad.blend",
+    "object": "Ferry Berth Pad"
+  },
+  "glb": "packs/ferry-berth-pad/exports/ferry-berth-pad.glb",
+  "dimensions_m_xyz_blender": [
+    0.65,
+    2.5,
+    1.45
+  ],
+  "triangles": 17436,
+  "pivot": "wall-center"
+}

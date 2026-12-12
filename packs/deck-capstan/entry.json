@@ -1,0 +1,25 @@
+{
+  "id": "deck-capstan",
+  "kind": "mesh",
+  "label": "Deck Capstan",
+  "description": "Vertical mooring capstan with a rope-polished steel drum, amber rims, an oil sight glass and a ribbed gearbox housing.",
+  "tags": [
+    "marine",
+    "mooring",
+    "capstan",
+    "deck hardware",
+    "machinery"
+  ],
+  "blender": {
+    "path": "packs/deck-capstan/library/deck-capstan.blend",
+    "object": "Deck Capstan"
+  },
+  "glb": "packs/deck-capstan/exports/deck-capstan.glb",
+  "dimensions_m_xyz_blender": [
+    0.99,
+    0.99,
+    0.889
+  ],
+  "triangles": 24672,
+  "pivot": "base-center"
+}

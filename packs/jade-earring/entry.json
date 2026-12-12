@@ -1,0 +1,26 @@
+{
+  "id": "jade-earring",
+  "kind": "mesh",
+  "label": "Jade Drop Earring",
+  "description": "Gold hinged hoop with a faceted green stone in a pear-shaped bezel. Static mesh.",
+  "tags": [
+    "human",
+    "earring",
+    "jewelry",
+    "accessory",
+    "gold",
+    "jade"
+  ],
+  "blender": {
+    "path": "packs/jade-earring/library/jade-earring.blend",
+    "object": "Jade Drop Earring"
+  },
+  "glb": "packs/jade-earring/exports/jade-earring.glb",
+  "dimensions_m_xyz_blender": [
+    0.0100183,
+    0.0120508,
+    0.0284157
+  ],
+  "triangles": 4660,
+  "pivot": "earlobe piercing, center of the upper wire"
+}

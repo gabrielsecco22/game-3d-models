@@ -1,0 +1,26 @@
+{
+  "id": "victoria-lily",
+  "kind": "mesh",
+  "label": "Amazon Water Lily Leaf",
+  "description": "A floating Victoria amazonica leaf with a fluted red rim, two drainage notches and branching ribs on the underside. Place the origin on the water surface.",
+  "tags": [
+    "amazon",
+    "brazil",
+    "freshwater",
+    "aquatic vegetation",
+    "vitória-régia",
+    "Victoria amazonica"
+  ],
+  "blender": {
+    "path": "packs/victoria-lily/library/victoria-lily.blend",
+    "object": "Amazon Water Lily Leaf"
+  },
+  "glb": "packs/victoria-lily/exports/victoria-lily.glb",
+  "dimensions_m_xyz_blender": [
+    2.0279,
+    1.964,
+    0.2007
+  ],
+  "triangles": 26432,
+  "pivot": "waterline-center"
+}

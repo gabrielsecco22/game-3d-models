@@ -1,0 +1,26 @@
+{
+  "id": "quay-fender",
+  "kind": "mesh",
+  "label": "Twin Cone Quay Fender",
+  "description": "Ferry berth fender with two rubber cones, six yellow wear pads, recessed bolts and paired support chains. Contact face points toward -Y in Blender.",
+  "tags": [
+    "marine",
+    "berthing",
+    "ferry",
+    "quay",
+    "fender",
+    "rubber"
+  ],
+  "blender": {
+    "path": "packs/quay-fender/library/quay-fender.blend",
+    "object": "Twin Cone Quay Fender"
+  },
+  "glb": "packs/quay-fender/exports/quay-fender.glb",
+  "dimensions_m_xyz_blender": [
+    1.376,
+    1.044,
+    2.69
+  ],
+  "triangles": 20404,
+  "pivot": "wall-center"
+}
